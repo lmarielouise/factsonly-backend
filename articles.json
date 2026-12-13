@@ -1,166 +1,202 @@
 {
   "francophone": [
     {
-      "id": "Le Monde--63589962790067026",
-      "source": "Le Monde",
-      "title": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
-      "excerpt": "Cet accord commercial doit plus que doubler les échanges entre les deux pays et raviver leurs relations diplomatiques, qui s’étaient abîmées en 2023 à la suite d’un incident en lien avec la communauté...",
-      "link": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
-      "time": "Il y a 10 min",
-      "pubDate": 1797117163.0
-    },
-    {
-      "id": "France Info--7790069682039645088",
-      "source": "France Info",
-      "title": "\"On voit que ça avance\" : le chantier titanesque de la mairie de Limoges",
-      "excerpt": "Les images de l’incendie de la mairie de Limoges en marge des manifestations du 17 octobre avaient provoqué un choc. Un incendie criminel avait gravement endommagé l’édifice. Depuis, des travaux d’urg...",
-      "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-voit-que-ca-avance-le-chantier-titanesque-de-la-mairie-de-limoges_8327025.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 27 min",
-      "pubDate": 1797116123.0
-    },
-    {
-      "id": "France Info-3078889733321648875",
-      "source": "France Info",
-      "title": "\"Des débris sont tombés juste à côté de mon petit-fils\" : plusieurs morts après l’explosion d’une usine en Serbie",
-      "excerpt": "La Hongrie et la Bulgarie, pays frontaliers de la Serbie, ont proposé leur aide après l’explosion d’une usine près de Belgrade. Les images et les témoignages des victimes sur place révèlent l’intensit...",
-      "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/des-debris-sont-tombes-juste-a-cote-de-mon-petit-fils-plusieurs-morts-apres-l-explosion-d-une-usine-en-serbie_8327037.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 28 min",
-      "pubDate": 1797116077.0
-    },
-    {
-      "id": "Le Monde-4355320048628894424",
-      "source": "Le Monde",
-      "title": "Gérard Filoche, ancienne figure de l’aile gauche du Parti socialiste, est mort à l’âge de 80 ans",
-      "excerpt": "« C’était un militant, un dirigeant, d’une inépuisable fidélité à l’idéal révolutionnaire du socialisme, à la lutte antifasciste et antiraciste », a réagi Jean-Luc Mélenchon. Gérard Filoche avait été...",
-      "link": "https://www.lemonde.fr/disparitions/article/2026/12/12/gerard-filoche-ancienne-figure-de-l-aile-gauche-du-parti-socialiste-est-mort-a-l-age-de-80-ans_6821205_3382.html",
-      "time": "Il y a 2h",
-      "pubDate": 1797109483.0
-    },
-    {
-      "id": "Le Monde-4774530646172600610",
-      "source": "Le Monde",
-      "title": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
-      "excerpt": "Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui o...",
-      "link": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
-      "time": "Il y a 2h",
-      "pubDate": 1797107994.0
-    },
-    {
-      "id": "France Info--8756367143518285764",
-      "source": "France Info",
-      "title": "Gérard Filoche, figure du PS puis de la gauche de la gauche, est mort à l'âge de 80 ans",
-      "excerpt": "\"Sa disparition endeuille la gauche\", écrit sa famille, qui a annoncé la nouvelle.",
-      "link": "https://www.franceinfo.fr/politique/gerard-filoche-figure-du-ps-puis-de-la-gauche-de-la-gauche-est-mort-a-l-age-de-80-ans_8327067.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 2h",
-      "pubDate": 1797107413.0
-    },
-    {
-      "id": "Le Monde--7274195540760263755",
-      "source": "Le Monde",
-      "title": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
-      "excerpt": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu et, depuis 1962, 1 635 glaciers ont été perdus », a so...",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
-      "time": "Il y a 2h",
-      "pubDate": 1797107358.0
-    },
-    {
-      "id": "Libération--7461210184348445426",
+      "id": "Libération--3705633753240571855",
       "source": "Libération",
-      "title": "Au premier meeting de Natacha Polony, une ode au souverainisme qui réunit les «orphelins de parti»",
-      "excerpt": "L’ancienne essayiste, créditée de 1 % dans les sondages, a rempli une petite salle parisienne pour son premier meeting de campagne, ce samedi 12 décembre. Une heure trente de chevènementisme avec un m...",
-      "link": "https://www.liberation.fr/politique/elections/au-premier-meeting-de-natacha-polony-une-ode-au-souverainisme-qui-reunit-les-orphelins-de-parti-20261212_VBFEOWNAIJFGDGUZPO6KH22ZTA/",
-      "time": "Il y a 3h",
-      "pubDate": 1797106936.0
+      "title": "G20 en Floride ou les funérailles de l’ordre ancien",
+      "excerpt": "Les 14 et 15 décembre, Trump entend régner sur ce sommet sur son fief. Mais ce qu’il présente comme un retour au réalisme diplomatique est en réalité celui des empires, des sphères d’influence et des...",
+      "link": "https://www.liberation.fr/idees-et-debats/tribunes/g20-en-floride-ou-les-funerailles-de-lordre-ancien-20261211_LTJJ5GUX5NCEDMJISBLY6Y65YQ/",
+      "time": "Il y a 3 min",
+      "pubDate": 1797156000.0
     },
     {
-      "id": "Libération--7282616977751936796",
+      "id": "Libération--6143239582049630076",
       "source": "Libération",
-      "title": "Tour en bateau et grand remplacement : à Mayotte, Marine Le Pen en terrain conquis",
-      "excerpt": "Arrivée ce samedi 12 décembre dans le département de l’océan Indien où elle est ultra-populaire, la candidate d’extrême droite a consacré le début de son déplacement à sa thématique préférée : l’immig...",
-      "link": "https://www.liberation.fr/politique/elections/tour-en-bateau-et-grand-remplacement-a-mayotte-marine-le-pen-en-terrain-conquis-20261212_3QRED62D4VAQTEVUNXUGAMYTZM/",
-      "time": "Il y a 3h",
-      "pubDate": 1797106022.0
+      "title": "EN DIRECT – Présidentielle 2027 : Les Ecologistes approuvent l’accord de coalition avec les insoumis",
+      "excerpt": "Un peu plus de 12 000 adhérents écolos étaient invités jusqu’à 9 heures ce dimanche, à voter pour ou contre l’accord de coalition entre les deux partis pour la présidentielle et les législatives à ven...",
+      "link": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+      "time": "Il y a 5 min",
+      "pubDate": 1797155861.0
     },
     {
-      "id": "Le Monde--15149873509990298",
-      "source": "Le Monde",
-      "title": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
-      "excerpt": "Tous les ministères seront concernés, a précisé le ministre au « Parisien », « à l’exception de ceux qui ont connu des crises structurelles cette année », à l’instar de l’enseignement supérieur, l’édu...",
-      "link": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
-      "time": "Il y a 3h",
-      "pubDate": 1797105945.0
-    },
-    {
-      "id": "France Info--6540754636704881840",
+      "id": "France Info-3457186558509109781",
       "source": "France Info",
-      "title": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
-      "excerpt": "Sébastien Lecornu avait annoncé ces coupes supplémentaires dans la semaine, afin de tenir l'objectif de déficit public à 5 % du PIB.",
-      "link": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 3h",
-      "pubDate": 1797104978.0
+      "title": "Présidentielle 2027 : \"Je quitte la course à l'Elysée\", acte Marine Tondelier après le vote des militants des Ecologistes pour le ralliement à Jean-Luc Mélenchon",
+      "excerpt": "Marine Tondelier s'était elle-même prononcée pour le retrait de sa candidature autonome, avant le résultat de la consultation des militants de son parti, qui ont approuvé l'accord de coalition avec La...",
+      "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 8 min",
+      "pubDate": 1797155725.0
     },
     {
-      "id": "France Info-8562565995169482976",
-      "source": "France Info",
-      "title": "En Israël, le nouveau ministre de la Défense veut \"renforcer la coopération\" avec les Etats-Unis",
-      "excerpt": "Parmi les priorités qu'il s'est données, Gadi Eisenkot a promis de restaurer l'image d'Israël à l'étranger, écornée par la politique de Benyamin Nétanyahou.",
-      "link": "https://www.franceinfo.fr/monde/israel/en-israel-le-nouveau-ministre-de-la-defense-veut-renforcer-la-cooperation-avec-les-etats-unis_8326992.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 3h",
-      "pubDate": 1797103443.0
-    },
-    {
-      "id": "France Info--7397241233020038579",
-      "source": "France Info",
-      "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
-      "excerpt": "Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.",
-      "link": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 4h",
-      "pubDate": 1797101661.0
-    },
-    {
-      "id": "France Info-7701393464243134666",
-      "source": "France Info",
-      "title": "Les pilotes d'Air France lèvent leur préavis de grève de Noël après l'abandon de la fiscalisation des indemnités de fin de carrière",
-      "excerpt": "Le texte budgétaire adopté vendredi par l'Assemblée nationale \"prévoit de maintenir le régime d'impôt sur le revenu antérieur à la loi de finances 2027 pour les indemnités de rupture\", s'est félicité...",
-      "link": "https://www.franceinfo.fr/france/14-juillet/les-pilotes-d-air-france-levent-leur-preavis-de-greve-de-noel-apres-l-abandon-de-la-fiscalisation-des-indemnites-de-fin-de-carriere_8326998.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 4h",
-      "pubDate": 1797101263.0
-    },
-    {
-      "id": "Le Monde-5345777074161747884",
-      "source": "Le Monde",
-      "title": "De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre",
-      "excerpt": "Rentré d’exil samedi 12 décembre, l’artisan de la proclamation d’indépendance unilatérale de 2017 trouve un paysage sociologique et politique très différent de celui qu’il avait laissé, avec un nouvea...",
-      "link": "https://www.lemonde.fr/international/article/2026/12/12/de-retour-en-catalogne-l-independantiste-carles-puigdemont-est-confronte-a-un-avenir-sombre_6821200_3210.html",
-      "time": "Il y a 4h",
-      "pubDate": 1797100412.0
-    },
-    {
-      "id": "Libération-3707599706952386224",
+      "id": "Libération--3217556665990705897",
       "source": "Libération",
-      "title": "Bercy de nouveau victime d’une cyberattaque, après un vol de données massif cet été",
-      "excerpt": "Le ministère de l’Economie et des Finances a fait état ce samedi d’une nouvelle cyberattaque visant cette fois la direction générale du Trésor, dont plusieurs services ont été mis «hors ligne» de mani...",
-      "link": "https://www.liberation.fr/economie/economie-numerique/bercy-de-nouveau-victime-dune-cyberattaque-apres-un-vol-de-donnees-massif-cet-ete-20261212_5WH2IPLJXRBQ5EM2EMGK4FDIWE/",
-      "time": "Il y a 5h",
-      "pubDate": 1797099615.0
+      "title": "«Pas de fréquence pour la haine» : plusieurs milliers de manifestants en France contre CNews",
+      "excerpt": "Entre 3 000 et 4 000 personnes ont défilé samedi à Paris contre la chaîne de Vincent Bolloré, accusée de relayer les discours xénophobes et racistes.",
+      "link": "https://www.liberation.fr/economie/medias/pas-de-frequence-pour-la-haine-plusieurs-milliers-de-manifestants-en-france-contre-cnews-20261213_O6MMSXZHWVARFDI6HOAZRCMRPU/",
+      "time": "Il y a 8 min",
+      "pubDate": 1797155725.0
     },
     {
-      "id": "France Info-3649919839783199436",
-      "source": "France Info",
-      "title": "Le PSG étouffe son voisin le Paris FC et assoit sa domination sur la Ligue 1",
-      "excerpt": "Le derby de la capitale a été dominé par le Paris Saint-Germain, vainqueur du PFC 2-0 samedi, la onzième victoire consécutive en championnat du leader de Ligue 1.",
-      "link": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-etouffe-son-voisin-le-paris-fc-et-assoit-sa-domination-sur-la-ligue-1_8326983.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 5h",
-      "pubDate": 1797099338.0
+      "id": "Libération-3821501830018394813",
+      "source": "Libération",
+      "title": "Dans les coulisses du G20, la discrète bataille pour la tête de l’ONU",
+      "excerpt": "Avec la volte-face de la France lors du dernier tour de vote, seul le Royaume-Uni a mis son veto à la candidature de l’Emiratie Lana Nusseibeh comme secrétaire générale des Nations unies. A Miami, le...",
+      "link": "https://www.liberation.fr/international/dans-les-coulisses-du-g20-la-discrete-bataille-pour-la-tete-de-lonu-20261213_ETZDMIC7B5ARHAU6MBH4MFZJNE/",
+      "time": "Il y a 12 min",
+      "pubDate": 1797155451.0
     },
     {
-      "id": "France Info--633684089456297923",
+      "id": "Libération-495394531886184522",
+      "source": "Libération",
+      "title": "Sommet du G20 : Donald Trump choisit de ne pas inviter Zelensky, malgré la présence de Poutine en visio",
+      "excerpt": "Lors de la grand-messe des dirigeants mondiaux, qui se tiendra les 14 et 15 décembre en Floride, manqueront physiquement les principaux concernés par une paix que souhaite signer le président américai...",
+      "link": "https://www.liberation.fr/international/europe/sommet-du-g20-donald-trump-choisit-de-ne-pas-inviter-zelensky-malgre-labsence-de-poutine-20261211_UNVHPBKQJFCZLNTI3EHA6NL7W4/",
+      "time": "Il y a 15 min",
+      "pubDate": 1797155302.0
+    },
+    {
+      "id": "France Info--1680933048238079647",
       "source": "France Info",
-      "title": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'extrême droite en Saxe-Anhalt",
-      "excerpt": "Ulrich Siegmund a pris la tête de la région allemande mardi, après avoir remporté les élections avec l'AfD en septembre.",
-      "link": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-extreme-droite-en-saxe-anhalt_8326947.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 5h",
-      "pubDate": 1797098791.0,
+      "title": "Jean-Christophe Mitterrand, fils aîné de l'ancien président de la République, meurt à 79 ans",
+      "excerpt": "Il avait été journaliste puis conseiller aux affaires africaines de son père à l'Elysée, avant d'être condamné dans l'affaire de l'Angolagate.",
+      "link": "https://www.franceinfo.fr/politique/francois-mitterrand/le-fils-aine-de-francois-mitterrand-jean-christophe-meurt-a-79-ans_8327457.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 21 min",
+      "pubDate": 1797154925.0
+    },
+    {
+      "id": "Libération-5051546607910414256",
+      "source": "Libération",
+      "title": "Dans l’art brut, costumes et parures ont tant d’allure",
+      "excerpt": "Richement illustré, «Parures et vêtements d’art brut», de Lucienne Peiry, offre un extraordinaire florilège de vêtements conçus dans des structures asilaires et par des créateurs solitaires et margina...",
+      "link": "https://www.liberation.fr/culture/arts/art-contemporain/dans-lart-brut-costumes-et-parures-ont-tant-dallure-20261213_OOITZSTV2RGVJK3GN4DQCASZO4/",
+      "time": "Il y a 29 min",
+      "pubDate": 1797154440.0
+    },
+    {
+      "id": "France Info--1143242321606671759",
+      "source": "France Info",
+      "title": "La dynamique sondagière de David Lisnard, la campagne présidentielle en outre-mer, le budget 2027... Le \"8h30 franceinfo\" d'Othman Nasrou",
+      "excerpt": "Le secrétaire général des Républicains, soutien de Bruno Retailleau, était l'invité de franceinfo dimanche. Il répondait aux questions de Camille Girerd et Benjamin Recouvreur.",
+      "link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/la-dynamique-sondagiere-de-david-lisnard-la-campagne-presidentielle-en-outre-mer-le-budget-2027-le-8h30-franceinfo-d-othman-nasrou_8282969.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 47 min",
+      "pubDate": 1797153361.0
+    },
+    {
+      "id": "Libération--4401019893470610064",
+      "source": "Libération",
+      "title": "Pourquoi «tout le monde» porte du velours côtelé ?",
+      "excerpt": "Chaque dimanche, «Libé» scrute les looks de la rue pour comprendre d’où viennent les tendances du moment. Aujourd’hui, le vêtement à sillons parallèles qui s’impose dans tous les vestiaires.",
+      "link": "https://www.liberation.fr/lifestyle/mode/pourquoi-tout-le-monde-porte-du-velours-cotele-20261213_MPRIYDFC2RFCTMEPHZG2CB6RHA/",
+      "time": "Il y a 48 min",
+      "pubDate": 1797153300.0
+    },
+    {
+      "id": "Libération--2231518051623472451",
+      "source": "Libération",
+      "title": "Présidentielle 2027 : les militants écologistes valident l’alliance avec Jean-Luc Mélenchon",
+      "excerpt": "Sans surprise, les adhérents du parti dirigé par Marine Tondelier ont voté pour l’accord de coalition avec les insoumis à 67 % de voix, a annoncé le mouvement sur ses réseaux sociaux ce dimanche 13 dé...",
+      "link": "https://www.liberation.fr/politique/presidentielle-2027-les-militants-ecologistes-valident-lalliance-avec-jean-luc-melenchon-20261213_Q7TN3WRIZNEH5GG5JO3YB2NVPQ/",
+      "time": "Il y a 51 min",
+      "pubDate": 1797153147.0
+    },
+    {
+      "id": "Le Monde-2839323859061544859",
+      "source": "Le Monde",
+      "title": "EN DIRECT, présidentielle 2027 : les militants des Ecologistes choisissent de soutenir Jean-Luc Mélenchon, avec 67 % des voix",
+      "excerpt": "Les adhérents écologistes ont approuvé ce dimanche l’accord de coalition signé avec LFI, à l’issue d’un vote qui atteint une participation de 75 %.",
+      "link": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html",
+      "time": "Il y a 52 min",
+      "pubDate": 1797153041.0
+    },
+    {
+      "id": "Le Monde-1604206277977430112",
+      "source": "Le Monde",
+      "title": "La justice interdit la fermeture d’un parc de Washington dont Donald Trump souhaite faire un golf haut de gamme",
+      "excerpt": "L’administration fédérale avait demandé en novembre la fermeture de l’East Potomac Park, que le président souhaite réaménager pour en faire un site à même d’accueillir des compétitions de haut niveau.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/13/la-justice-interdit-la-fermeture-d-un-parc-de-washington-dont-donald-trump-souhaite-faire-un-golf-haut-de-gamme_6821366_3210.html",
+      "time": "Il y a 1h",
+      "pubDate": 1797152602.0
+    },
+    {
+      "id": "Libération-3913298208297269794",
+      "source": "Libération",
+      "title": "Aux candidats à la présidentielle : nous sommes tous les enfants de l’audiovisuel public",
+      "excerpt": "Face à la volonté de plusieurs candidats de privatiser France Télévisions et Radio France, le juriste Ridhwane Allouche rappelle leurs apports et l’attachement des Français, du Massif central à Pointe...",
+      "link": "https://www.liberation.fr/idees-et-debats/tribunes/aux-candidats-a-la-presidentielle-nous-sommes-tous-les-enfants-de-laudiovisuel-public-20261213_HCL5JQTUERE3FNVBZMC3YAD5JQ/",
+      "time": "Il y a 1h",
+      "pubDate": 1797152400.0
+    },
+    {
+      "id": "France Info--1887826655242831910",
+      "source": "France Info",
+      "title": "Pour décarboner son réseau de chaleur, la Finlande mise sur les SMR, ces petits réacteurs nucléaires que la France veut également développer",
+      "excerpt": "En parallèle des réacteurs EPR2, la France développe des projets de petits réacteurs modulaires. Plusieurs entreprises françaises espèrent se positionner sur ce marché, qui suscite également l'intérêt...",
+      "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/pour-decarboner-son-reseau-de-chaleur-la-finlande-mise-sur-les-smr-et-inspire-la-filiere-nucleaire-francaise_8294690.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 1h",
+      "pubDate": 1797151633.0
+    },
+    {
+      "id": "France Info--7001357625407332344",
+      "source": "France Info",
+      "title": "\"Si le budget n'est pas attribué, je n'ai pas les 400 000 heures de rattrapage\", prévient le ministre de l'Éducation nationale après trois mois de mobilisation des lycéens",
+      "excerpt": "Edouard Geffray, interrogé dimanche sur France Inter, indique par ailleurs que \"330 membres du personnel et plus de 600 élèves\" ont été blessés depuis le début du mouvement.",
+      "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/si-le-budget-n-est-pas-attribue-je-n-ai-pas-les-400-000-heures-de-rattrapage-previent-le-ministre-de-l-education-nationale-apres-trois-mois-de-mobilisation-des-lyceens_8185382.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 1h",
+      "pubDate": 1797151228.0
+    },
+    {
+      "id": "France Info-5451581233676303225",
+      "source": "France Info",
+      "title": "\"L'idée, c'était de faire un film d'auteur en grand, dans le style des films qui nous ont fait aimer le cinéma\" : Javier Calvo et Javier Ambrossi racontent la genèse de \"La Bola Negra\"",
+      "excerpt": "\"La Bola Negra\" est inspiré par une pièce de théâtre inachevée de Federico Garcia Lorca, et par le combat et la poésie de ce grand écrivain espagnol assassiné par les Franquistes en 1936.",
+      "link": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/entretien-l-idee-c-etait-de-faire-un-film-d-auteur-en-grand-dans-le-style-des-films-qui-nous-ont-fait-aimer-le-cinema-javier-calvo-et-javier-ambrossi-racontent-la-genese-de-la-bola-negra_8314332.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 1h",
+      "pubDate": 1797150668.0
+    },
+    {
+      "id": "Libération-807014722973905460",
+      "source": "Libération",
+      "title": "Qui s’occupera de mon frère si je meurs avant lui ?",
+      "excerpt": "Une mission sur le vieillissement des personnes handicapées et leurs aidants soulève une question qui me hante depuis longtemps.",
+      "link": "https://www.liberation.fr/idees-et-debats/opinions/qui-soccupera-de-mon-frere-si-je-meurs-avant-lui-20261213_LJWRJSI36RDIFFCQTOSMYJWIJQ/",
+      "time": "Il y a 2h",
+      "pubDate": 1797148800.0
+    },
+    {
+      "id": "Le Monde-8501267280542313420",
+      "source": "Le Monde",
+      "title": "Marco Fuchs, le PDG du fabricant de satellites OHB, symbole de la montée en puissance de l’Allemagne dans l’industrie spatiale",
+      "excerpt": "Le dirigeant de cette entreprise familiale installée à Brême, dans le nord du pays, est en train de s’imposer comme l’acteur central du rattrapage national du secteur par rapport à la France.",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/13/marco-fuchs-le-pdg-du-fabricant-de-satellites-ohb-symbole-de-la-montee-en-puissance-de-l-allemagne-dans-l-industrie-spatiale_6821357_3234.html",
+      "time": "Il y a 3h",
+      "pubDate": 1797145206.0
+    },
+    {
+      "id": "Le Monde--1510148858111244904",
+      "source": "Le Monde",
+      "title": "La Serbie entame un deuil national de trois jours après l’explosion meurtrière d’une usine ; la piste d’un sabotage n’est pas exclue",
+      "excerpt": "Onze morts ont été confirmées par les autorités, dont celles d’un pompier et d’une gendarme. La déflagration a fait près de 1 800 blessés, dont environ 180 ont été hospitalisés, selon le ministre de l...",
+      "link": "https://www.lemonde.fr/international/article/2026/12/13/la-serbie-entame-un-deuil-national-de-trois-jours-apres-l-explosion-meurtiere-d-une-usine-la-piste-d-un-sabotage-n-est-pas-exclue_6821355_3210.html",
+      "time": "Il y a 3h",
+      "pubDate": 1797144030.0
+    },
+    {
+      "id": "France Info--8609288929518406748",
+      "source": "France Info",
+      "title": "\"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion",
+      "excerpt": "La Serbie observe à partir de dimanche un deuil national de trois jours après la violente déflagration survenue samedi dans la nuit, dans une usine d'explosifs près de Belgrade, faisant au moins onze...",
+      "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 3h",
+      "pubDate": 1797143953.0
+    },
+    {
+      "id": "France Info-5115356143840896414",
+      "source": "France Info",
+      "title": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+      "excerpt": "Elle est la cinquième Miss du département à être couronnée lors des 12 dernières éditions du concours, après Ève Gilles, Maëva Coucke, Iris Mittenaere et Camille Cerf.",
+      "link": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 3h",
+      "pubDate": 1797142961.0,
       "sources": [
         "France Info",
         "Le Monde"
@@ -169,288 +205,252 @@
       "sourceCount": 2
     },
     {
-      "id": "Libération-8341393182395376261",
-      "source": "Libération",
-      "title": "«Le Clepsydre», dans les couloirs du temps avec le cinéaste W. J. Has",
-      "excerpt": "Restauré en 2025 et sorti en Blu-Ray mi-novembre, le long métrage du réalisateur polonais, prix du Jury à Cannes en 1973, est un pur bijou excentrique qui s’enfonce dans le dédale d’un sanatorium.",
-      "link": "https://www.liberation.fr/culture/cinema/le-clepsydre-dans-les-couloirs-du-temps-avec-le-cineaste-w-j-has-20261212_DJKLPL7WAJEYHJBUUPLVQROBP4/",
-      "time": "Il y a 5h",
-      "pubDate": 1797097560.0
-    },
-    {
-      "id": "Libération-4654631205086378613",
-      "source": "Libération",
-      "title": "Be-Bop-A-Lula : des stars du rock pour l’investiture du président brésilien",
-      "excerpt": "Parmi les noms annoncés, Tom Morello du groupe Rage Against the Machine, et Roger Waters des Pink Floyd.",
-      "link": "https://www.liberation.fr/culture/musique/be-bop-a-lula-des-stars-du-rock-pour-linvestiture-du-president-bresilien-20261212_VCI7YTTTGZGRRK2OXSEJ6PCKWA/",
-      "time": "Il y a 5h",
-      "pubDate": 1797096877.0
-    },
-    {
-      "id": "Libération--7103311774865120427",
-      "source": "Libération",
-      "title": "Au LAM, l’exposition «Singulières» scrute les femmes de l’art brut",
-      "excerpt": "Trente ans après avoir monté sa première exposition sur ce mouvement artistique, le musée de Villeneuve-d’Ascq en redéfinit les contours en se concentrant sur les artistes féminines, connues ou anonym...",
-      "link": "https://www.liberation.fr/culture/arts/au-lam-lexposition-singulieres-scrute-les-femmes-de-lart-brut-20261212_IJFUXVM52RGE3BQEF72BE5H76A/",
-      "time": "Il y a 6h",
-      "pubDate": 1797093900.0
-    },
-    {
-      "id": "Libération--1489131395282145529",
-      "source": "Libération",
-      "title": "OR : «L’envie de filer vers de nouveaux mondes»",
-      "excerpt": "Avec ce disque né pendant le Covid, Oriol Riverola, alias OR, s’est posé une question existentielle : les clubs étant fermés, quelle musique créer ? Pour un album concept, une pochette idoine, illustr...",
-      "link": "https://www.liberation.fr/culture/musique/or-lenvie-de-filer-vers-de-nouveaux-mondes-20261212_RMF4W2MS3FG3BATAKGJ42RJR7I/",
-      "time": "Il y a 7h",
-      "pubDate": 1797091380.0
-    },
-    {
-      "id": "France Info--5806481680903162056",
+      "id": "France Info--5812659233564217447",
       "source": "France Info",
-      "title": "Invitations à des meetings, participation à des émissions, échanges avec les équipes de campagne… Comment les partis politiques cherchent à séduire les influenceurs",
-      "excerpt": "À quelques mois de la présidentielle de 2027, les partis politiques courtisent les influenceurs pour toucher de nouveaux électeurs. Jusqu'où peuvent-ils aller dans leurs relations avec ces créateurs d...",
-      "link": "https://www.franceinfo.fr/elections/invitations-a-des-meetings-participation-a-des-emissions-echanges-avec-les-equipes-de-campagne-comment-les-partis-politiques-cherchent-a-seduire-les-influenceurs-pour-la-presidentielle-2027_8323920.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 7h",
-      "pubDate": 1797090220.0
+      "title": "Faites-vous partie des 2,3 millions de foyers qui toucheront la prime de Noël à partir de mardi ?",
+      "excerpt": "Cette aide exceptionnelle, comprise entre 152 et 500 euros, est réservée aux personnes qui perçoivent certains minima sociaux. Les premiers versements débutent mardi.",
+      "link": "https://www.franceinfo.fr/economie/faites-vous-partie-des-2-3-millions-de-foyers-qui-toucheront-la-prime-de-noel-a-partir-de-mardi_8324871.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 4h",
+      "pubDate": 1797141709.0
     },
     {
-      "id": "Libération--2353058348053390301",
-      "source": "Libération",
-      "title": "Loger ceux qui nous nourrissent : dans le Sud-Ouest, les initiatives pour du logement social paysan fleurissent",
-      "excerpt": "Dans la crise agricole, la question du logement, notamment dans des projets de transmission ou d’installation, demeure un angle mort des politiques publiques. Au Pays basque et en Gironde, des collect...",
-      "link": "https://www.liberation.fr/economie/loger-ceux-qui-nous-nourrissent-dans-le-sud-ouest-les-initiatives-pour-du-logement-social-paysan-fleurissent-20261212_MGUBILZ7QFGAHJOHXNO36WHBMM/",
-      "time": "Il y a 7h",
-      "pubDate": 1797090143.0
+      "id": "France Info--7100527303332911751",
+      "source": "France Info",
+      "title": "\"Un langage que les humains ne comprennent pas\" : pourquoi le \"neuralese\", utilisé par les intelligences artificielles, inquiète les spécialistes",
+      "excerpt": "Et si les IA communiquaient entre elles ? Le patron de Microsoft a évoqué ce concept, qui rend potentiellement les raisonnements et le mode de pensée des agents moins clairs pour les humains. Non sans...",
+      "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-langage-que-les-humains-ne-comprennent-pas-pourquoi-le-neuralese-utilise-par-les-intelligences-artificielles-inquiete-les-specialistes_8324838.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 4h",
+      "pubDate": 1797141684.0
     },
     {
-      "id": "Libération--1322529067460609222",
-      "source": "Libération",
-      "title": "Policière blessée d’une balle dans la tête en Essonne : le suspect déjà connu de la justice pour plusieurs condamnations",
-      "excerpt": "Le tireur présumé, un homme de 33 ans, est présenté à un juge ce samedi en vue de sa mise en examen pour «tentative de meurtre». Selon «le Parisien», il aurait affirmé avoir tiré «par accident».",
-      "link": "https://www.liberation.fr/societe/police-justice/policiere-blessee-par-balle-en-essonne-le-suspect-affirme-avoir-tire-par-accident-les-circonstances-encore-floues-20261212_VGPB7OP4O5AY5KOGEFRD5GYS3Q/",
-      "time": "Il y a 7h",
-      "pubDate": 1797089217.0
-    },
-    {
-      "id": "Libération--7646378575713922023",
-      "source": "Libération",
-      "title": "En Belgique, le Premier ministre nationaliste démissionne sur fond de crise budgétaire",
-      "excerpt": "Le roi Philippe a accepté ce samedi 12 décembre le départ de Bart De Wever, qui a échoué à trouver un compromis avec sa coalition. Il avait déjà tenté de quitter ses fonctions en novembre, mais le sou...",
-      "link": "https://www.liberation.fr/international/europe/en-belgique-le-premier-ministre-nationaliste-demissionne-sur-fond-de-crise-budgetaire-20261212_VBSQM6P7ZFEX5JEJPXTLPR52GY/",
-      "time": "Il y a 8h",
-      "pubDate": 1797088129.0
-    },
-    {
-      "id": "Le Monde-5352296012545037917",
+      "id": "Le Monde--3792847471735805202",
       "source": "Le Monde",
-      "title": "Quatre déserteurs russes racontent l’horreur de la guerre de Poutine : « Plus d’une centaine de soldats sont morts dans mes bras »",
-      "excerpt": "Réfugiés en France après avoir fui le front ukrainien, quatre soldats russes ont accepté que le photographe russe Sergei Stroitelev, lui-même exilé en Europe, capture la réalité de leur nouvelle vie....",
-      "link": "https://www.lemonde.fr/international/article/2026/12/12/quatre-deserteurs-russes-racontent-l-horreur-de-la-guerre-de-poutine-plus-d-une-centaine-de-soldats-sont-morts-dans-mes-bras_6821180_3210.html",
-      "time": "Il y a 8h",
-      "pubDate": 1797087620.0
+      "title": "Quels coffrets DVD et Blu-ray offrir pour Noël 2026 ? Les 12 choix du « Monde »",
+      "excerpt": "De Julien Duvivier à Philip Kaufman, en passant par Jean Renoir et Akira Kurosawa, les critiques cinéma de la rédaction proposent leur sélection de coffrets pour les fêtes de fin d’année.",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/13/quels-coffrets-dvd-et-blu-ray-offrir-pour-noel-2026-les-12-choix-du-monde_6821354_3246.html",
+      "time": "Il y a 4h",
+      "pubDate": 1797141601.0
     },
     {
-      "id": "Le Monde-8189391794808430631",
+      "id": "Le Monde-2955840397880262642",
       "source": "Le Monde",
-      "title": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie, qui a fait 11 morts et 1 600 blessés",
-      "excerpt": "Une « énorme explosion » et une « série de détonations extrêmement puissantes » ont eu lieu, dans la nuit de samedi à dimanche, dans l’usine Prva Iskra. La Serbie a décrété un deuil national de trois...",
-      "link": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html",
-      "time": "Il y a 8h",
-      "pubDate": 1797086008.0
+      "title": "Donald Trump écarte l’hypothèse d’une intervention militaire imminente à Cuba",
+      "excerpt": "Le président des Etats-Unis prévient toutefois que « quelque chose va se passer » sur l’île « dans un futur pas trop lointain », alors que la presse américaine évoque des offres d’exil pour les dirige...",
+      "link": "https://www.lemonde.fr/international/article/2026/12/13/cuba-donald-trump-ecarte-une-intervention-militaire-imminente_6821352_3210.html",
+      "time": "Il y a 4h",
+      "pubDate": 1797140582.0
     },
     {
-      "id": "Le Monde--7427542273497285103",
+      "id": "Le Monde--4108611019928233074",
       "source": "Le Monde",
-      "title": "Epidémie de rougeole aux Etats-Unis : chez les amish, les ravages du virus et des antivax",
-      "excerpt": "La rougeole est de retour aux Etats-Unis, où elle a fait une vingtaine de morts depuis 2025. La Pennsylvanie est en première ligne de cette flambée de l’épidémie. Les communautés amish qui y vivent so...",
-      "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/epidemie-de-rougeole-aux-etats-unis-chez-les-amish-les-ravages-du-virus-et-des-antivax_6821110_4500055.html",
-      "time": "Il y a 18h",
-      "pubDate": 1797051609.0
+      "title": "Mercedes Erra, publicitaire : « Une fois passé la frontière franco-espagnole, je n’ai plus été la même »",
+      "excerpt": "« Je ne serais pas arrivée là si… » Chaque semaine, « Le Monde » interroge une personnalité sur un moment décisif de son existence. La publicitaire évoque l’exil qui a conduit sa famille de l’Espagne...",
+      "link": "https://www.lemonde.fr/societe/article/2026/12/13/mercedes-erra-publicitaire-une-fois-passe-la-frontiere-franco-espagnole-je-n-ai-plus-ete-la-meme_6821348_3224.html",
+      "time": "Il y a 5h",
+      "pubDate": 1797138033.0
+    },
+    {
+      "id": "Le Monde-2343824292763070551",
+      "source": "Le Monde",
+      "title": "En Ukraine, la défense antiaérienne peine à s’adapter au cycle très court des innovations russes",
+      "excerpt": "Pluie de missiles balistiques et de drones à réaction, intégration de l’IA : dans la course d’ajustement entre le glaive et le bouclier, les Russes font preuve dans les airs d’une agilité bien supérie...",
+      "link": "https://www.lemonde.fr/international/article/2026/12/13/en-ukraine-la-defense-antiaerienne-peine-a-s-adapter-au-cycle-tres-court-des-innovations-russes_6821347_3210.html",
+      "time": "Il y a 5h",
+      "pubDate": 1797138016.0
+    },
+    {
+      "id": "Le Monde--3475257427152816663",
+      "source": "Le Monde",
+      "title": "Jean-Christophe Mitterrand, ex-conseiller aux affaires africaines et fils aîné de François Mitterrand, est mort à 79 ans",
+      "excerpt": "D’abord journaliste, puis figure marquante de la « Françafrique » durant les mandats de son père, avant d’être consultant, Jean-Christophe Mitterrand avait été rattrapé par plusieurs affaires judiciai...",
+      "link": "https://www.lemonde.fr/disparitions/article/2026/12/13/jean-christophe-mitterrand-ex-conseiller-aux-affaires-africaines-et-fils-aine-de-francois-mitterrand-meurt-a-79-ans_6821236_3382.html",
+      "time": "Il y a 10h",
+      "pubDate": 1797120028.0
     }
   ],
   "anglophone": [
     {
-      "id": "NPR--8484849902092617601",
+      "id": "NPR-6262123637285567236",
+      "source": "NPR",
+      "title": "New law bans Japanese princess from becoming empress, prompting protests",
+      "excerpt": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+      "time": "Il y a 56 min",
+      "pubDate": 1797152845.0
+    },
+    {
+      "id": "BBC News--2711908516927741922",
+      "source": "BBC News",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "excerpt": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+      "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 5h",
+      "pubDate": 1797135201.0
+    },
+    {
+      "id": "NPR-3159206085143785143",
+      "source": "NPR",
+      "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+      "excerpt": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself.",
+      "link": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+      "time": "Il y a 7h",
+      "pubDate": 1797130966.0
+    },
+    {
+      "id": "BBC News--2767100961700898161",
+      "source": "BBC News",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "excerpt": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+      "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 7h",
+      "pubDate": 1797128754.0
+    },
+    {
+      "id": "BBC News-6219807805091210525",
+      "source": "BBC News",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "excerpt": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 9h",
+      "pubDate": 1797120803.0
+    },
+    {
+      "id": "BBC News--6953427646263365357",
+      "source": "BBC News",
+      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "excerpt": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+      "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 10h",
+      "pubDate": 1797120147.0
+    },
+    {
+      "id": "BBC News--7133777529255583059",
+      "source": "BBC News",
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "excerpt": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 11h",
+      "pubDate": 1797116395.0
+    },
+    {
+      "id": "NPR--1332689601131885791",
       "source": "NPR",
       "title": "How poetry can help you when you have a beauty emergency",
       "excerpt": "NPR's Felix Contreras speaks with Maggie Smith, co-host of <em>You Could Make This Beautiful</em> from WBUR, a podcast about making life more beautiful through poetry.",
       "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
-      "time": "Il y a 47 min",
+      "time": "Il y a 11h",
       "pubDate": 1797114943.0
     },
     {
-      "id": "NPR-4741197245963568385",
+      "id": "NPR--8789576534422505288",
       "source": "NPR",
       "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
       "excerpt": "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid.",
       "link": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
-      "time": "Il y a 49 min",
+      "time": "Il y a 11h",
       "pubDate": 1797114825.0
     },
     {
-      "id": "BBC News-7158805714972167814",
-      "source": "BBC News",
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "excerpt": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 2h",
-      "pubDate": 1797109708.0
-    },
-    {
-      "id": "NPR-70672988704510124",
+      "id": "NPR--8909822960135907442",
       "source": "NPR",
       "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
       "excerpt": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
       "link": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
-      "time": "Il y a 3h",
+      "time": "Il y a 13h",
       "pubDate": 1797106828.0
     },
     {
-      "id": "BBC News--1864578048071436089",
+      "id": "BBC News-7666566026777638252",
       "source": "BBC News",
       "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
       "excerpt": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
       "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 3h",
+      "time": "Il y a 14h",
       "pubDate": 1797104203.0
     },
     {
-      "id": "BBC News--1054238244325322460",
+      "id": "BBC News-6125965691664470800",
       "source": "BBC News",
       "title": "Belgium's prime minister resigns after failed budget negotiations",
       "excerpt": "Bart De Wever quits after months of failed negotiations over the country's budget.",
       "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 4h",
+      "time": "Il y a 15h",
       "pubDate": 1797102184.0
     },
     {
-      "id": "NPR--5519672947995373813",
+      "id": "NPR-5273974136599246128",
       "source": "NPR",
-      "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
+      "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
       "excerpt": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigr...",
       "link": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-      "time": "Il y a 5h",
+      "time": "Il y a 15h",
       "pubDate": 1797099684.0
     },
     {
-      "id": "BBC News-4134520228248367240",
+      "id": "BBC News--8261128839795296390",
       "source": "BBC News",
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "excerpt": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
       "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 9h",
+      "time": "Il y a 19h",
       "pubDate": 1797085298.0
     },
     {
-      "id": "NPR--2765082428618512148",
+      "id": "NPR-10806461398448840",
       "source": "NPR",
       "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
       "excerpt": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
       "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-      "time": "Il y a 9h",
+      "time": "Il y a 19h",
       "pubDate": 1797084315.0
     },
     {
-      "id": "BBC News-7373587978434355462",
+      "id": "BBC News-7282780670166849211",
       "source": "BBC News",
       "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
       "excerpt": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
       "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 9h",
+      "time": "Il y a 20h",
       "pubDate": 1797083791.0
     },
     {
-      "id": "NPR-5978888436103839267",
+      "id": "NPR-9068534212704844824",
       "source": "NPR",
       "title": "Perspective: Let the woman have her lobster salad!",
       "excerpt": "Fashion designer and socialite Nicky Hilton Rothschild complained that her daughter's former nanny once requested a pricey lobster salad from a restaurant, and social media pinched back.",
       "link": "https://www.npr.org/2026/12/12/nx-s1-6067192/perspective-let-the-woman-have-her-lobster-salad",
-      "time": "Il y a 10h",
+      "time": "Il y a 21h",
       "pubDate": 1797080400.0
     },
     {
-      "id": "BBC News--9110347304794298144",
+      "id": "BBC News--7387142536964431388",
       "source": "BBC News",
       "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
       "excerpt": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
       "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 10h",
+      "time": "Il y a 21h",
       "pubDate": 1797079479.0
     },
     {
-      "id": "NPR-1984060452827901326",
+      "id": "NPR-4363748237671338936",
       "source": "NPR",
       "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
       "excerpt": "A shooting at a mosque in Milwaukee, Wisconsin Friday was a targeted attack according to police. Police say the alleged shooter was killed by someone at the scene.",
       "link": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
-      "time": "Il y a 10h",
+      "time": "Il y a 21h",
       "pubDate": 1797079244.0
     },
     {
-      "id": "NPR--3298046171518409139",
+      "id": "NPR-702838554266287720",
       "source": "NPR",
       "title": "Data centers are eyesores. Better design could help more than just their looks",
       "excerpt": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmeti...",
       "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
-      "time": "Il y a 11h",
+      "time": "Il y a 22h",
       "pubDate": 1797076800.0
     },
     {
-      "id": "BBC News--3794856343655143476",
-      "source": "BBC News",
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "excerpt": "A number of people are dead and hundreds injured, local officials say.",
-      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 11h",
-      "pubDate": 1797075193.0
-    },
-    {
-      "id": "BBC News--1108234766944977642",
-      "source": "BBC News",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "excerpt": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 12h",
-      "pubDate": 1797074095.0
-    },
-    {
-      "id": "NPR--6386231665272030811",
-      "source": "NPR",
-      "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-      "excerpt": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, w...",
-      "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-      "time": "Il y a 13h",
-      "pubDate": 1797069600.0
-    },
-    {
-      "id": "NPR--5085864000240984460",
-      "source": "NPR",
-      "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
-      "excerpt": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits.",
-      "link": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
-      "time": "Il y a 13h",
-      "pubDate": 1797069600.0
-    },
-    {
-      "id": "BBC News--4589131602703212056",
-      "source": "BBC News",
-      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-      "excerpt": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 15h",
-      "pubDate": 1797061328.0
-    },
-    {
-      "id": "BBC News-4557187371019888760",
-      "source": "BBC News",
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "excerpt": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 17h",
-      "pubDate": 1797055334.0
-    },
-    {
-      "id": "The Guardian-2030461755786108262",
+      "id": "The Guardian--9176092665091485815",
       "source": "The Guardian",
       "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
       "excerpt": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central b...",
@@ -459,7 +459,7 @@
       "pubDate": 1796990406.0
     },
     {
-      "id": "The Guardian--5474980456465135973",
+      "id": "The Guardian--6925090909564926201",
       "source": "The Guardian",
       "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
       "excerpt": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African countr...",
@@ -468,16 +468,16 @@
       "pubDate": 1796989698.0
     },
     {
-      "id": "The Guardian-6074858405280140156",
+      "id": "The Guardian--695335308109173160",
       "source": "The Guardian",
       "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
       "excerpt": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airst...",
       "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
-      "time": "Il y a 1j",
+      "time": "Il y a 2j",
       "pubDate": 1796970196.0
     },
     {
-      "id": "The Guardian--7959959536731291323",
+      "id": "The Guardian--7516375523786794583",
       "source": "The Guardian",
       "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
       "excerpt": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “<a href=\"https://www.theguardian.com/uk-news/2026/d...",
@@ -486,7 +486,7 @@
       "pubDate": 1796933580.0
     },
     {
-      "id": "The Guardian-8641887712166623204",
+      "id": "The Guardian-5571654286068966929",
       "source": "The Guardian",
       "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
       "excerpt": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances...",
@@ -495,7 +495,7 @@
       "pubDate": 1796933554.0
     },
     {
-      "id": "The Guardian-1776043171503642272",
+      "id": "The Guardian--3762428064451490118",
       "source": "The Guardian",
       "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
       "excerpt": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers <ul><li><a href=\"https://www.theguardian.com/world/2026/dec/10/tell-us-are-you-affected-by-uks-ban...",
@@ -504,7 +504,7 @@
       "pubDate": 1796924571.0
     },
     {
-      "id": "The Guardian--5485604466398842755",
+      "id": "The Guardian--9166732414566555495",
       "source": "The Guardian",
       "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
       "excerpt": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared...",
@@ -513,7 +513,7 @@
       "pubDate": 1796904027.0
     },
     {
-      "id": "The Guardian--793696996833018253",
+      "id": "The Guardian--1227589794414422996",
       "source": "The Guardian",
       "title": "Chileans turn on far-right president who took power after election landslide",
       "excerpt": "José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts <ul><li><a href=\"https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-o...",
@@ -522,23 +522,23 @@
       "pubDate": 1796900426.0
     },
     {
-      "id": "The Guardian-4394610315772252937",
+      "id": "The Guardian-3765280153832310965",
       "source": "The Guardian",
       "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
       "excerpt": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been sell...",
       "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-      "time": "Il y a 2j",
+      "time": "Il y a 3j",
       "pubDate": 1796882420.0
     },
     {
-      "id": "The Guardian--3489557060404710994",
+      "id": "The Guardian-1698549765601071894",
       "source": "The Guardian",
       "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
       "excerpt": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the...",
       "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-      "time": "Il y a 2j",
+      "time": "Il y a 3j",
       "pubDate": 1796882420.0
     }
   ],
-  "lastUpdate": "2026-12-12T23:22:49.009181"
+  "lastUpdate": "2026-12-13T10:03:39.785977"
 }
