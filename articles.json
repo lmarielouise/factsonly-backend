@@ -1,13 +1,22 @@
 {
   "francophone": [
     {
-      "id": "France Info--5802064314225163602",
+      "id": "France Info--5172164150344483140",
       "source": "France Info",
-      "title": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
-      "excerpt": "La commune de Porto Belo où se trouvait la maison de retraite, localité portuaire située dans le sud du Brésil, a immédiatement déclaré sept jours de deuil après ce qui a été qualifié de tragédie.",
-      "link": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 6 min",
-      "pubDate": 1798277769.0,
+      "title": "Le Hezbollah bloque les accès à l'aéroport de Beyrouth après une trêve à Noël pour protester contre une décision du gouvernement libanais",
+      "excerpt": "L'organisation proche du régime iranien réagit à confiscation d'une demi-tonne d'explosifs lui appartenant.",
+      "link": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 16 min",
+      "pubDate": 1798299455.0
+    },
+    {
+      "id": "France Info--7729203079052556423",
+      "source": "France Info",
+      "title": "En Israël, Benyamin Nétanyahou appelle à une nouvelle manifestation contre le gouvernement de Gadi Eisenkot",
+      "excerpt": "L'ancien Premier ministre donne rendez-vous à ses partisans pour protester contre le soutien de députés arabes israéliens à la coalition conduite par Gadi Eisenkot.",
+      "link": "https://www.franceinfo.fr/monde/israel/benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-contre-le-nouveau-gouvernement-israelien_8345264.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 21 min",
+      "pubDate": 1798299174.0,
       "sources": [
         "France Info",
         "Le Monde"
@@ -16,462 +25,474 @@
       "sourceCount": 2
     },
     {
-      "id": "France Info--8908138497075947483",
-      "source": "France Info",
-      "title": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée avec l'aide de centaines de bénévoles",
-      "excerpt": "Sa trottinette électrique et sa cigarette électronique ont été retrouvées lors de premières recherches, a annoncé la sous-préfète, Hélène Geronimi samedi matin lors d'un point-presse.",
-      "link": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 48 min",
-      "pubDate": 1798275263.0
+      "id": "Libération--5455542387757679905",
+      "source": "Libération",
+      "title": "A Toulouse, l’incendie qui a visé le principal fournisseur de matériel de maintien de l’ordre revendiqué par des militants anti-violences policières",
+      "excerpt": "Deux bureaux du groupe Etienne Lacroix ont brûlé mercredi 23 décembre à Muret. Dans un texte publié par le média «Contre attaque», un collectif anonyme revendique un «sabotage» en réponse aux violence...",
+      "link": "https://www.liberation.fr/societe/police-justice/a-toulouse-lincendie-qui-a-vise-le-principal-fournisseur-de-materiel-de-maintien-de-lordre-revendique-par-des-militants-anti-violences-policieres-20261226_QCJEOGS6WVBOLNXD35NMZXCJMI/",
+      "time": "Il y a 40 min",
+      "pubDate": 1798298019.0
     },
     {
-      "id": "Libération-1782123023703029289",
+      "id": "France Info--2670693029649923559",
+      "source": "France Info",
+      "title": "L'état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes en France",
+      "excerpt": "Plusieurs départements sont particulièrement concernés par cette nouvelle vague de reconnaissance dont La Moselle, la Meurthe-et-Moselle et la Gironde.",
+      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/l-etat-de-catastrophe-naturelle-en-raison-de-la-secheresse-de-2026-reconnu-pour-plus-de-2-000-nouvelles-communes-en-france_8345240.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 1h",
+      "pubDate": 1798295876.0
+    },
+    {
+      "id": "France Info--5212940456341014462",
+      "source": "France Info",
+      "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen pour meurtre et tentatives de meurtre",
+      "excerpt": "L'homme de 48 ans est soupçonné d'avoir tenté de projeter son ex-compagne par la fenêtre de l'appartement, avant de s'en prendre aux deux nourrissons, âgés d'à peine 3 mois et dont il n'est pas le pèr...",
+      "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 1h",
+      "pubDate": 1798295284.0
+    },
+    {
+      "id": "France Info--1976278045619065875",
+      "source": "France Info",
+      "title": "Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño",
+      "excerpt": "Des pluies diluviennes, des inondations et des glissements de terrain ont fait plus d'une centaine de morts dans plusieurs pays du continent sud-américain.",
+      "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 1h",
+      "pubDate": 1798295180.0
+    },
+    {
+      "id": "Libération-6214473346760329385",
       "source": "Libération",
-      "title": "Jumelles défenestrées à Pantin : le mis en cause va être mis en examen dans la journée",
+      "title": "Incendies, évacuations, dévastations… Un été 2026 sous le signe du feu",
+      "excerpt": "Retour en images sur un été marqué par des incendies hors normes. En tout, ce sont plus de 260 000 personnes qui ont été évacuées à l’été 2026. ­Du jamais-vu en France.",
+      "link": "https://www.liberation.fr/plus/numeros-speciaux/incendies-evacuations-devastations-un-ete-2026-sous-le-signe-du-feu-20261226_XIWPD6XIU5CI3FUWEJKC4SDTDQ/",
+      "time": "Il y a 1h",
+      "pubDate": 1798295160.0
+    },
+    {
+      "id": "Libération-136780213677062800",
+      "source": "Libération",
+      "title": "Au Tchad, 56 militaires tués dans des combats contre Boko Haram",
+      "excerpt": "L’armée affirme avoir tué plus de 200 jihadistes dans des affrontements jeudi 24 décembre dans la région du lac Tchad. Les assaillants sont «venus du Niger», selon le président tchadien.",
+      "link": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/",
+      "time": "Il y a 1h",
+      "pubDate": 1798295147.0
+    },
+    {
+      "id": "Libération-2363064563317128526",
+      "source": "Libération",
+      "title": "Guerre en Ukraine : Kyiv frappée par des missiles russes dès la fin de la trêve de Noël, un mort et 3 000 immeubles privés de chauffage",
+      "excerpt": "La capitale ukrainienne a été touchée par des frappes de Moscou dans la nuit du vendredi 25 au samedi 26 décembre, une heure après l’expiration du cessez-le-feu. Volodymyr Zelensky demande une «aide d...",
+      "link": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-20261226_DGOZ7T66SZFJHI77U4QTVSCRI4/",
+      "time": "Il y a 1h",
+      "pubDate": 1798294997.0
+    },
+    {
+      "id": "Libération-8358011485165183488",
+      "source": "Libération",
+      "title": "Le fleuve Paraguay atteint un niveau record à Asunción du fait des pluies liées à El Niño, le bilan humain s’alourdit",
+      "excerpt": "Au moment où les inondations ont déjà fait 28 morts dans ce pays d’Amérique du Sud depuis le 8 décembre, le niveau relevé dans la capitale jeudi 24 décembre a dépassé d’un centimètre les 9,01 mètres e...",
+      "link": "https://www.liberation.fr/international/amerique/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino-20261225_2A2QZJGKXZAPZA5LTDYJTLZPBM/",
+      "time": "Il y a 1h",
+      "pubDate": 1798294426.0
+    },
+    {
+      "id": "Le Monde-6469550043551897652",
+      "source": "Le Monde",
+      "title": "Bébés défenestrés à Pantin : le suspect, ex-conjoint de la mère des deux enfants, mis en examen pour meurtre et tentatives de meurtre",
+      "excerpt": "Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson est toujours en soins intensifs...",
+      "link": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-ex-conjoint-de-la-mere-des-deux-enfants-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_6825503_3224.html",
+      "time": "Il y a 1h",
+      "pubDate": 1798293956.0
+    },
+    {
+      "id": "Libération-239692595661364616",
+      "source": "Libération",
+      "title": "Jumelles défenestrées à Pantin : le mis en cause mis en examen pour meurtre et tentatives de meurtre",
       "excerpt": "L’ex-compagnon de la mère des deux petites, dont l’une est morte de ses blessures, risque la réclusion criminelle à perpétuité.",
       "link": "https://www.liberation.fr/societe/police-justice/jumelles-defenestrees-a-pantin-le-mis-en-cause-va-etre-mis-en-examen-dans-la-journee-20261226_PQCUGRCFJNFN3HEANL3D4QOFOM/",
       "time": "Il y a 1h",
-      "pubDate": 1798273410.0
+      "pubDate": 1798293403.0
     },
     {
-      "id": "Libération-7003940474294049746",
-      "source": "Libération",
-      "title": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram",
-      "excerpt": "L’armée affirme avoir tué plus de 200 jihadistes dans des combats jeudi 24 décembre dans la région du lac Tchad. Emmanuel Macron a exprimé sur X sa «solidarité» avec le pays frappé par le «terrorisme»...",
-      "link": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/",
-      "time": "Il y a 1h",
-      "pubDate": 1798272848.0
-    },
-    {
-      "id": "France Info-6252739793579125502",
+      "id": "France Info--2133220829163991501",
       "source": "France Info",
-      "title": "Cela fait \"60 ans qu’il n'avait pas fait aussi chaud le jour de Noël\", note le météorologue Patrick Marlière",
-      "excerpt": "Les températures en moyenne sur le territoire étaient \"entre 5 et 7°C au-dessus des normales de saison\", explique sur franceinfo le météorologue, avec à certains endroits des températures déjà printan...",
-      "link": "https://www.franceinfo.fr/environnement/meteo/cela-fait-60-ans-qu-il-n-avait-pas-fait-aussi-chaud-le-jour-de-noel-note-le-meteorologue-patrick-marliere_8345018.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 1h",
-      "pubDate": 1798272836.0
+      "title": "Un homme soupçonné d'avoir assassiné son ex-compagne mis en examen et placé en détention provisoire à La Réunion",
+      "excerpt": "Fabrice Hoarau, principal suspect dans l'affaire de la mort de l'enseignante retrouvée décédée le 18 novembre dernier dans sa piscine à Saint-Joseph, a avoué les faits qui lui sont reprochés. En atten...",
+      "link": "https://la1ere.franceinfo.fr/reunion/feminicide-presume-a-saint-joseph-le-principal-suspect-fabrice-hoarau-reconnait-les-faits-et-est-place-en-detention-1770761.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 2h",
+      "pubDate": 1798292863.0
     },
     {
-      "id": "Libération-8864466887908015692",
+      "id": "Libération-3571119269916538935",
       "source": "Libération",
-      "title": "«Zapper Bolloré», affaire Thélyson Orélien… Nos temps forts culturels de l’année 2026",
-      "excerpt": "Du phénomène «GTA VI» au succès de «Notre Salut», tour d’horizon des événements qui ont marqué l’actualité pour «Libé».",
-      "link": "https://www.liberation.fr/plus/numeros-speciaux/zapper-bollore-affaire-thelyson-orelien-nos-temps-forts-culturels-de-lannee-2026-20261226_ZER7FMUJVZCHVKT7W7CSDFPCIU/",
-      "time": "Il y a 1h",
-      "pubDate": 1798272660.0
+      "title": "Le rappeur Maes interpellé au Maroc, suspecté d’avoir commandité des assassinats",
+      "excerpt": "De son vrai Walid Georgey, l’artiste de 31 ans a été arrêté jeudi 24 décembre sur la base d’un mandat émis par la France. Il est mis en cause dans trois attaques ayant fait deux morts en Seine-Saint-D...",
+      "link": "https://www.liberation.fr/societe/police-justice/le-rappeur-maes-interpelle-au-maroc-suspecte-davoir-commandite-des-assassinats-20261226_WJ4SMNY7NRBODMJHCQXTFJINE4/",
+      "time": "Il y a 2h",
+      "pubDate": 1798292826.0
     },
     {
-      "id": "Libération-1306423875634069414",
-      "source": "Libération",
-      "title": "Les destins suspendus des travailleurs sous OQTF : «Au lieu de leur pourrir la vie, on devrait les remercier»",
-      "excerpt": "Ils œuvrent en tant qu’artisan, enseignant, médecin, parfois depuis plusieurs années. Du jour au lendemain, une obligation de quitter le territoire français vient tout balayer. De la Creuse à la régio...",
-      "link": "https://www.liberation.fr/societe/immigration/les-destins-suspendus-des-travailleurs-sous-oqtf-au-lieu-de-leur-pourrir-la-vie-on-devrait-les-remercier-20261226_RPODLYFQNFFOTCYWMKAN3KWIMY/",
-      "time": "Il y a 1h",
-      "pubDate": 1798272000.0
-    },
-    {
-      "id": "France Info--3839146507138698626",
+      "id": "France Info--4548475906154840665",
       "source": "France Info",
-      "title": "Une carte détaillée et inédite de l'état de nos forêts anciennes produite par l'Inrae pour mieux appréhender les zones à protéger",
-      "excerpt": "Cette carte a été réalisée à partir de la première carte d’état-major datant de 1850. Elle apporte de nouveaux éléments pour la conservation de la nature et constitue un nouvel outil d’aide à la prise...",
-      "link": "https://www.franceinfo.fr/environnement/crise-climatique/forets/une-carte-detaillee-et-inedite-de-l-etat-de-nos-forets-anciennes-produite-par-l-inrae-pour-mieux-apprehender-les-zones-a-proteger_8345006.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 1h",
-      "pubDate": 1798271642.0
+      "title": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
+      "excerpt": "A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire. Au moins 3 000 immeubles sont privés de chauf...",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 2h",
+      "pubDate": 1798292518.0
     },
     {
-      "id": "Libération--1776647620486681013",
-      "source": "Libération",
-      "title": "Guerre en Ukraine : Kyiv frappée par des missiles russes dès la fin de la trêve de Noël",
-      "excerpt": "La capitale ukrainienne a été touchée par des frappes de Moscou dans la nuit du vendredi 25 au samedi 26 décembre, une heure après l’expiration du cessez-le-feu. L’armée dénombre onze blessés.",
-      "link": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-20261226_DGOZ7T66SZFJHI77U4QTVSCRI4/",
-      "time": "Il y a 1h",
-      "pubDate": 1798271117.0,
-      "sources": [
-        "Libération",
-        "France Info"
-      ],
-      "multiSource": true,
-      "sourceCount": 2
-    },
-    {
-      "id": "Le Monde-1777006624795254156",
+      "id": "Le Monde-1344084693718209597",
       "source": "Le Monde",
-      "title": "En Inde, une explosion meurtrière dans une mine illégale dans l’Etat du Meghalaya fait au moins huit morts",
-      "excerpt": "Selon le journal « The Hindu », les huit personnes tuées sont toutes originaires de l’Etat voisin d’Assam. En février, 33 mineurs avaient déjà été tués dans une autre explosion au Meghalaya.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/26/en-inde-une-explosion-meurtriere-dans-une-mine-illegale-dans-l-etat-du-meghalaya-fait-au-moins-huit-morts_6825477_3210.html",
+      "title": "Cuba : un navire militaire américain a été aperçu au large de l’île",
+      "excerpt": "Le jeudi 24 décembre, un navire de guerre américain a été aperçu au large de Cuba. Cette présence militaire intervient alors que la tension monte entre Washington et La Havane depuis quelques jours.",
+      "link": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html",
       "time": "Il y a 2h",
-      "pubDate": 1798270480.0
+      "pubDate": 1798291778.0
     },
     {
-      "id": "Libération-8140201349034965477",
+      "id": "Libération--6710063507498270074",
       "source": "Libération",
-      "title": "Dans l’Eure, une femme et son fils de 6 ans percutés par deux trains successifs",
-      "excerpt": "Les deux accidents ont eu lieu vendredi 25 décembre dans l’après-midi. Dans des circonstances encore inconnues, le garçon a d’abord été frappé, avant que sa mère, qui cherchait à le préserver, ne soit...",
-      "link": "https://www.liberation.fr/societe/police-justice/dans-leure-une-femme-et-son-fils-de-six-percutes-par-deux-trains-successifs-20261226_5SLHNMPZSJFKZKFCS3X647LWGA/",
+      "title": "Insultée sur CNews après une émission où elle dinait avec Bruno Retailleau, une militante porte plainte pour cyberharcèlement",
+      "excerpt": "Fadella Ouidef, 41 ans, est la cible de propos injurieux et racistes depuis son passage dans un programme de David Pujadas. Elle a saisi la justice et l’Arcom après une insulte proférée lundi par le p...",
+      "link": "https://www.liberation.fr/societe/police-justice/il-aurait-du-leur-chier-a-la-gueule-insultee-sur-cnews-apres-une-emission-ou-elle-dinait-avec-bruno-retailleau-une-militante-porte-plainte-pour-cyberharcelement-20261226_5JQ4LT533RAQRL2CJSEEAH3MN4/",
       "time": "Il y a 2h",
-      "pubDate": 1798270325.0
+      "pubDate": 1798291453.0
     },
     {
-      "id": "France Info-5843531882978237648",
-      "source": "France Info",
-      "title": "\"Je ne consomme pas du tout dans ce magasin\" : le boom des plateformes de revente de cartes-cadeaux après Noël",
-      "excerpt": "Certains sites proposent une plateforme d'achat et de revente de ces cartes afin de faire le bonheur de quelques-uns et parfois, quelques économies.",
-      "link": "https://www.franceinfo.fr/decouverte/noel/je-ne-consomme-pas-du-tout-dans-ce-magasin-le-boom-des-plateformes-de-revente-de-cartes-cadeaux-apres-noel_8344520.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 2h",
-      "pubDate": 1798269560.0
-    },
-    {
-      "id": "Libération-4395061589302644987",
+      "id": "Libération--3190588573398097029",
       "source": "Libération",
-      "title": "En Europe, une Gen Z en colère qui cherche son avenir politique",
-      "excerpt": "D’un pays à l’autre, les revendications de la jeunesse diffèrent mais les slogans et les modes d’action circulent. Derrière les mobilisations de cet automne se dessine une même inquiétude face à l’ave...",
-      "link": "https://www.liberation.fr/international/europe/en-europe-une-gen-z-en-colere-qui-cherche-son-avenir-politique-20261226_VKREKQWDZRF6NDDD32D376I4LI/",
+      "title": "Insuffler de la bonne humeur au pays ? Vaste programme, et pas seulement pour les politiques !",
+      "excerpt": "Alors que les deux tiers des Français voient le futur en noir, le pessimisme ambiant, sur lequel prospèrent les populismes, est propre aux démocraties qui ne déclarent pas l’avenir écrit d’avance. Pou...",
+      "link": "https://www.liberation.fr/idees-et-debats/tribunes/insuffler-de-la-bonne-humeur-au-pays-vaste-programme-et-pas-seulement-pour-les-politiques-20261226_WXMVR2GAZFHKHCKEUSW5GNLYCA/",
       "time": "Il y a 2h",
-      "pubDate": 1798268580.0
+      "pubDate": 1798291194.0
     },
     {
-      "id": "France Info--4092183024002889527",
-      "source": "France Info",
-      "title": "Au moins 17 morts en Equateur dans des glissements de terrain liés au phénomène El Niño",
-      "excerpt": "Les glissements de terrain ont détruit des maisons et enseveli leurs habitants dans le nord-ouest du pays, où de fortes pluies s'abattent depuis jeudi.",
-      "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-17-morts-en-equateur-dans-des-glissements-de-terrain-lies-au-phenomene-el-nino_8344994.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 2h",
-      "pubDate": 1798268202.0
-    },
-    {
-      "id": "France Info--1104502333460275461",
-      "source": "France Info",
-      "title": "Alpine lance un rappel des modèles A390 à cause d'un risque incendie",
-      "excerpt": "Les voitures électriques A390 de la marque Alpine sont à l'arrêt forcé. Un an après le début de sa commercialisation, le luxueux modèle fait l'objet d'une campagne de rappel en raison d'un risque ince...",
-      "link": "https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 2h",
-      "pubDate": 1798267971.0
-    },
-    {
-      "id": "Libération-2057427751242667313",
+      "id": "Libération--5433855837511989487",
       "source": "Libération",
-      "title": "Comment associations et autorités luttent contre le trafic d’animaux sauvages sur les réseaux sociaux",
-      "excerpt": "Face à la mode des «animaux sauvages domestiqués», les organismes publics et les collectifs de protection des espèces sauvages tentent d’identifier les auteurs d’infraction s’affichant en ligne. Une t...",
-      "link": "https://www.liberation.fr/environnement/animaux/comment-associations-et-autorites-luttent-contre-le-trafic-danimaux-sauvages-sur-les-reseaux-sociaux-20261226_NNEYY37LTFC37GIIMAENP3LWEE/",
-      "time": "Il y a 2h",
-      "pubDate": 1798267500.0
-    },
-    {
-      "id": "France Info-1667302230783450661",
-      "source": "France Info",
-      "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
-      "excerpt": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande.",
-      "link": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
+      "title": "Menaces russes en Finlande : après avoir abattu un probable missile russe, Helsinki dénonce une nouvelle violation de son espace aérien",
+      "excerpt": "Quelques heures seulement après une conférence de presse où il attribuait à Moscou l’engin abattu par les troupes finlandaises la veille, Helsinki a fait état d’une nouvelle violation de son espace aé...",
+      "link": "https://www.liberation.fr/international/europe/lengin-volant-abattu-en-finlande-est-probablement-un-missile-de-croisiere-russe-charge-dexplosifs-selon-helsinki-20261225_KDXJ4R5BQZGZ5BGJPQ65TYNKBY/",
       "time": "Il y a 3h",
-      "pubDate": 1798267277.0
+      "pubDate": 1798288771.0
     },
     {
-      "id": "Libération-7415441642600966961",
-      "source": "Libération",
-      "title": "Nous, socialistes, n’accepterons jamais que la gauche radicale soit mise sur le même plan que l’extrême droite",
-      "excerpt": "Mettre un signe égal entre LFI et l’extrême droite comme l’a fait Raphaël Glucksmann le 6 décembre dernier à la Villette, c’est contribuer à saper le front républicain : c’est prendre le risque de fra...",
-      "link": "https://www.liberation.fr/idees-et-debats/tribunes/nous-socialistes-naccepterons-jamais-que-la-gauche-radicale-soit-mise-sur-le-meme-plan-que-lextreme-droite-20261226_F2G4X7SDWVBIZDDIRYZGBMCOA4/",
+      "id": "France Info-5869134400753246146",
+      "source": "France Info",
+      "title": "Enquête ouverte, battue organisée, trottinette retrouvée... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
+      "excerpt": "L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin et une enquête pour disparition inquiétante a ét...",
+      "link": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
       "time": "Il y a 3h",
-      "pubDate": 1798266000.0
+      "pubDate": 1798287187.0
     },
     {
-      "id": "Libération--5328599154811960769",
-      "source": "Libération",
-      "title": "La gauche de la gauche, à laquelle je tiens, ne doit pas succomber tout entière au mélenchonisme, par Robert Hirsch",
-      "excerpt": "Dans une lettre ouverte à ses camarades de l’Après, Debout, Génération·s, NPA, PCF, l’historien estime que la gauche ne peut se réunir à nouveau qu’en rompant avec l’antisémitisme que produit Jean-Luc...",
-      "link": "https://www.liberation.fr/idees-et-debats/tribunes/la-gauche-de-la-gauche-a-laquelle-je-tiens-ne-doit-pas-succomber-tout-entiere-au-melenchonisme-par-robert-hirsch-20261226_GFVPALNURJGLJAFZN6UGHKB3JE/",
+      "id": "France Info-8864476608623004535",
+      "source": "France Info",
+      "title": "Neige en abondance dans les Pyrénées et risque d'avalanche marqué pour quatre départements",
+      "excerpt": "L'Ariège, la Haute-Garonne, les Hautes-Pyrénées, les Pyrénées-Orientales sont classés en vigilance jaune pour risques d'avalanche ce samedi 26 décembre 2026 jusqu'à 17 heures selon le dernier bulletin...",
+      "link": "https://france3-regions.franceinfo.fr/occitanie/hautes-pyrenees/tarbes/neige-en-abondance-dans-les-pyrenees-et-risque-d-avalanche-marque-pour-quatre-departements-3471806.html#xtor=RSS-3-[lestitres]",
       "time": "Il y a 3h",
-      "pubDate": 1798266000.0
+      "pubDate": 1798286341.0
     },
     {
-      "id": "France Info-2532942388865270879",
+      "id": "Le Monde--6471439567166925088",
+      "source": "Le Monde",
+      "title": "Quand des locataires quittent leur logement de peur d’une expulsion et se retrouvent sans solution durable",
+      "excerpt": "Sous la menace de propriétaires agissant hors de toute procédure judiciaire, des ménages partent volontairement et se replient sur des hébergements provisoires qui peuvent durer, sans que les associat...",
+      "link": "https://www.lemonde.fr/societe/article/2026/12/26/quand-des-locataires-quittent-leur-logement-de-peur-d-une-expulsion-et-se-retrouvent-sans-solution-durable_6825492_3224.html",
+      "time": "Il y a 4h",
+      "pubDate": 1798282810.0
+    },
+    {
+      "id": "Le Monde--9115319746947262662",
+      "source": "Le Monde",
+      "title": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
+      "excerpt": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements, et ont fait au moins 115 morts. Le gouvernement appelle...",
+      "link": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
+      "time": "Il y a 4h",
+      "pubDate": 1798282605.0
+    },
+    {
+      "id": "Le Monde-7300648649496010466",
+      "source": "Le Monde",
+      "title": "Un avis de recherche national a été déposé pour retrouver Joy Valentin, une adolescente de 15 ans portée disparue en Meurthe-et-Moselle",
+      "excerpt": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette et sa cigarette électronique ont été retrouvées par la gendarmerie de Lunéville, qui continue ses recherches, aidée pa...",
+      "link": "https://www.lemonde.fr/societe/article/2026/12/26/un-avis-de-recherche-national-a-ete-depose-pour-retrouver-joy-valentin-une-adolescente-de-15-ans-portee-disparue-en-meurthe-et-moselle_6825486_3224.html",
+      "time": "Il y a 6h",
+      "pubDate": 1798277561.0
+    },
+    {
+      "id": "France Info--1535423890007462896",
       "source": "France Info",
       "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
       "excerpt": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehor...",
       "link": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 3h",
+      "time": "Il y a 9h",
       "pubDate": 1798264836.0
     },
     {
-      "id": "Le Monde--4685518803567156768",
+      "id": "Le Monde--9145353164094489194",
       "source": "Le Monde",
-      "title": "EN DIRECT, guerre en Ukraine : la Russie poursuit ses attaques sur l’Ukraine après l’expiration de la première des trois trêves négociées",
-      "excerpt": "L’administration militaire de Kiev a fait état d’un premier bilan de 11 blessés, et le maire de la capitale ukrainienne, Vitali Klitschko, a rapporté qu’une « infrastructure » avait été touchée, provo...",
-      "link": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html",
-      "time": "Il y a 4h",
-      "pubDate": 1798262757.0
+      "title": "Rénovation de théâtres et de cinémas de niche, financement de festivals… Les nouveaux terrains de jeu du luxe",
+      "excerpt": "Les marques de luxe choisissent de plus en plus de soutenir des lieux confidentiels, rénovent des petits théâtres ou des salles de cinéma d’art et d’essai, aident à la création de spectacles vivants e...",
+      "link": "https://www.lemonde.fr/m-styles/article/2026/12/26/renovation-de-theatres-et-de-cinemas-de-niche-financement-de-festivals-les-nouveaux-terrains-de-jeu-du-luxe_6825474_4497319.html",
+      "time": "Il y a 9h",
+      "pubDate": 1798264802.0
     },
     {
-      "id": "Le Monde--8680008113214953404",
+      "id": "Le Monde-1188496046804469694",
       "source": "Le Monde",
-      "title": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : la lente élaboration du Nouveau Testament",
-      "excerpt": "« Les débuts du christianisme » (2/3). Les adeptes du Christ ajoutent à la Bible hébraïque un ensemble d’écrits qui les caractérisent. Selon un processus complexe exposé par le grand historien disparu...",
-      "link": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/26/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-la-lente-elaboration-du-nouveau-testament_6825470_6038514.html",
-      "time": "Il y a 4h",
-      "pubDate": 1798261239.0
+      "title": "Ces restaurants où l’on sert de bons (et beaux) restes",
+      "excerpt": "Si les rayons spécialisés des librairies et les réseaux sociaux débordent de recettes permettant de cuisiner les rebuts, épluchures et autres carcasses, ce sont désormais les belles maisons qui s’empa...",
+      "link": "https://www.lemonde.fr/m-styles/article/2026/12/26/ces-restaurants-ou-l-on-sert-de-bons-et-beaux-restes_6825471_4497319.html",
+      "time": "Il y a 10h",
+      "pubDate": 1798261244.0
     },
     {
-      "id": "Le Monde--4830996591837447353",
+      "id": "Le Monde-3474817852237650154",
       "source": "Le Monde",
-      "title": "« Stephen King » : comment Guy Astic et Frank Lafond ont passé au crible tous les mondes du maître de l’horreur",
-      "excerpt": "Spécialistes de la littérature de genre et du cinéma, les auteurs dressent une cartographie monumentale de l’œuvre littéraire de l’écrivain états-unien – et de ses adaptations – dans la collection « L...",
-      "link": "https://www.lemonde.fr/livres/article/2026/12/26/stephen-king-comment-guy-astic-et-frank-lafond-ont-passe-au-crible-tous-les-mondes-du-maitre-de-l-horreur_6825468_3260.html",
-      "time": "Il y a 4h",
-      "pubDate": 1798261228.0
-    },
-    {
-      "id": "Le Monde--3383468192631076265",
-      "source": "Le Monde",
-      "title": "En Syrie, deux ans après la fin du régime Al-Assad, le brumeux marché des pièces de l’organisation Etat islamique, vendues à prix d’or",
-      "excerpt": "Pendant son « califat » (2014-2019), l’organisation djihadiste frappait sa propre monnaie, seul moyen de transaction alors autorisé. Convoitées par des amateurs d’histoire et des numismates, ces pièce...",
-      "link": "https://www.lemonde.fr/m-perso/article/2026/12/26/en-syrie-deux-ans-apres-la-fin-du-regime-al-assad-le-brumeux-marche-des-pieces-de-l-organisation-etat-islamique-vendues-a-prix-d-or_6825467_4497916.html",
-      "time": "Il y a 4h",
-      "pubDate": 1798261224.0
-    },
-    {
-      "id": "Le Monde-1592404255518004465",
-      "source": "Le Monde",
-      "title": "Présidentielle 2027 : l’avenir incertain d’Ambroise de Rancourt, artisan de la « normalisation » de Marine Le Pen",
-      "excerpt": "L’énarque passé par la gauche radicale est dépossédé de son rôle de coordinateur du programme du RN depuis la condamnation en appel de Marine Le Pen. Mis à l’écart, il a aussi été ciblé et perquisitio...",
-      "link": "https://www.lemonde.fr/politique/article/2026/12/26/presidentielle-2027-l-avenir-incertain-d-ambroise-de-rancourt-artisan-de-la-normalisation-de-marine-le-pen_6825464_823448.html",
-      "time": "Il y a 4h",
+      "title": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
+      "excerpt": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour s...",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
+      "time": "Il y a 10h",
       "pubDate": 1798261208.0
     },
     {
-      "id": "Le Monde-3523954276652536011",
+      "id": "Le Monde-8529803163528105311",
       "source": "Le Monde",
-      "title": "Marion Cotillard à l’affiche dans « Roma Elastica » : « Jouer dans un film de Bertrand Mandico, c’est entrer dans une œuvre d’art »",
-      "excerpt": "L’actrice française, qui incarne une star sur le déclin dans le dernier long-métrage du cinéaste, évoque, dans un entretien au « Monde », l’univers singulier du réalisateur et le vieillissement au cin...",
-      "link": "https://www.lemonde.fr/culture/article/2026/12/26/marion-cotillard-a-l-affiche-dans-roma-elastica-jouer-dans-un-film-de-bertrand-mandico-c-est-entrer-dans-une-uvre-d-art_6825463_3246.html",
-      "time": "Il y a 4h",
-      "pubDate": 1798260302.0
-    },
-    {
-      "id": "Le Monde--665175897916239869",
-      "source": "Le Monde",
-      "title": "Tchad : 56 militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
-      "excerpt": "Près de 150 soldats ont également été blessés, a annoncé l’armée, qui a aussi affirmé que plus de 200 combattants du groupe djihadiste avaient été tués, dont quatre hauts responsables.",
-      "link": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
-      "time": "Il y a 9h",
-      "pubDate": 1798243286.0
-    },
-    {
-      "id": "Le Monde--9208186041807378769",
-      "source": "Le Monde",
-      "title": "Les 70 ans de l’affaire Vincendon et Henry au mont Blanc, drame fondateur du secours professionnel en montagne",
-      "excerpt": "L’agonie de ces deux alpinistes, suivie en direct de la vallée de Chamonix, a ému la France durant onze jours, à la fin de l’année 1956. Au-delà de l’emballement médiatique et des querelles de sauvete...",
-      "link": "https://www.lemonde.fr/sport/article/2026/12/25/les-70-ans-de-l-affaire-vincendon-et-henry-au-mont-blanc-drame-fondateur-du-secours-professionnel-en-montagne_6825296_3242.html",
-      "time": "Il y a 15h",
-      "pubDate": 1798221600.0
+      "title": "Entre Emmanuel Macron et les journalistes, l’histoire d’une grande défiance",
+      "excerpt": "« Macron, histoire d’une révolution manquée » (5/7). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son actio...",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/26/entre-emmanuel-macron-et-les-journalistes-l-histoire-d-une-grande-defiance_6825461_823448.html",
+      "time": "Il y a 11h",
+      "pubDate": 1798259404.0
     }
   ],
   "anglophone": [
     {
-      "id": "BBC News--6010583434464269265",
-      "source": "BBC News",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "excerpt": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 7 min",
-      "pubDate": 1798277719.0
-    },
-    {
-      "id": "NPR--6056041552977574590",
-      "source": "NPR",
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "excerpt": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "time": "Il y a 32 min",
-      "pubDate": 1798276197.0
-    },
-    {
-      "id": "BBC News--3871164729373645653",
+      "id": "BBC News-7277193783779495927",
       "source": "BBC News",
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "excerpt": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
       "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 1h",
-      "pubDate": 1798274060.0
+      "time": "Il y a 34 min",
+      "pubDate": 1798298398.0
     },
     {
-      "id": "The Guardian--5150412667173122115",
-      "source": "The Guardian",
-      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-      "excerpt": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean <ul><li><a href=\"https://guardian.ctdonate.org/\"><strong>Donate to the chari...",
-      "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-      "time": "Il y a 1h",
-      "pubDate": 1798272017.0
-    },
-    {
-      "id": "The Guardian--1940369847559168193",
-      "source": "The Guardian",
-      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-      "excerpt": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to t...",
-      "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-      "time": "Il y a 2h",
-      "pubDate": 1798270053.0
-    },
-    {
-      "id": "The Guardian-6708033510618797794",
-      "source": "The Guardian",
-      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-      "excerpt": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake...",
-      "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-      "time": "Il y a 2h",
-      "pubDate": 1798269327.0
-    },
-    {
-      "id": "BBC News--7500495211269478262",
+      "id": "BBC News-7355752037827697511",
       "source": "BBC News",
-      "title": "Al Jazeera network banned from operating in Pakistan",
-      "excerpt": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-      "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 2h",
-      "pubDate": 1798268751.0
+      "title": "US storm continues to disrupt holiday travel",
+      "excerpt": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 42 min",
+      "pubDate": 1798297928.0
     },
     {
-      "id": "The Guardian--4055557250962300229",
-      "source": "The Guardian",
-      "title": "At least 14 die in retirement home fire in Brazil",
-      "excerpt": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a l...",
-      "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-      "time": "Il y a 4h",
-      "pubDate": 1798262853.0,
+      "id": "NPR--2964776264887723915",
+      "source": "NPR",
+      "title": "The stirring stories behind 12 of our favorite Global South photos from 2026",
+      "excerpt": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+      "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+      "time": "Il y a 43 min",
+      "pubDate": 1798297821.0
+    },
+    {
+      "id": "BBC News-6232988803111816419",
+      "source": "BBC News",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "excerpt": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 2h",
+      "pubDate": 1798293026.0
+    },
+    {
+      "id": "BBC News-839946783386805344",
+      "source": "BBC News",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "excerpt": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 2h",
+      "pubDate": 1798290314.0
+    },
+    {
+      "id": "NPR-7630451670905565200",
+      "source": "NPR",
+      "title": "Perspective: Another year, another chat with the man in the big red suit",
+      "excerpt": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+      "time": "Il y a 2h",
+      "pubDate": 1798290000.0
+    },
+    {
+      "id": "BBC News-4856216540624112107",
+      "source": "BBC News",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "excerpt": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 3h",
+      "pubDate": 1798287029.0,
       "sources": [
-        "The Guardian",
-        "BBC News"
+        "BBC News",
+        "The Guardian"
       ],
       "multiSource": true,
       "sourceCount": 2
     },
     {
-      "id": "BBC News--437098002070735954",
+      "id": "The Guardian--8205912924805367111",
+      "source": "The Guardian",
+      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "excerpt": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of...",
+      "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "time": "Il y a 3h",
+      "pubDate": 1798286422.0
+    },
+    {
+      "id": "NPR--8477707808369830978",
+      "source": "NPR",
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "excerpt": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+      "time": "Il y a 4h",
+      "pubDate": 1798284723.0
+    },
+    {
+      "id": "The Guardian-1666199341024963920",
+      "source": "The Guardian",
+      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+      "excerpt": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have lon...",
+      "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+      "time": "Il y a 4h",
+      "pubDate": 1798282821.0
+    },
+    {
+      "id": "NPR--604200414006678607",
+      "source": "NPR",
+      "title": "How one family went from auto shop owners to environmental campaigners",
+      "excerpt": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+      "time": "Il y a 5h",
+      "pubDate": 1798279200.0
+    },
+    {
+      "id": "NPR--3811674799393317193",
+      "source": "NPR",
+      "title": "Ahead of 2028, Vance navigates the VP trap",
+      "excerpt": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+      "time": "Il y a 5h",
+      "pubDate": 1798279200.0
+    },
+    {
+      "id": "NPR--9093434401265641514",
+      "source": "NPR",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "excerpt": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "time": "Il y a 6h",
+      "pubDate": 1798276197.0
+    },
+    {
+      "id": "The Guardian--7773004040076990420",
+      "source": "The Guardian",
+      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+      "excerpt": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean <ul><li><a href=\"https://guardian.ctdonate.org/\"><strong>Donate to the chari...",
+      "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+      "time": "Il y a 7h",
+      "pubDate": 1798272017.0
+    },
+    {
+      "id": "The Guardian--94083725687959391",
+      "source": "The Guardian",
+      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+      "excerpt": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to t...",
+      "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+      "time": "Il y a 8h",
+      "pubDate": 1798270053.0
+    },
+    {
+      "id": "The Guardian--829539998480693511",
+      "source": "The Guardian",
+      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "excerpt": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake...",
+      "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+      "time": "Il y a 8h",
+      "pubDate": 1798269327.0
+    },
+    {
+      "id": "BBC News-4865263760845989342",
       "source": "BBC News",
-      "title": "Japan's defence minister admits communication failures over soldier's death",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "excerpt": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 8h",
+      "pubDate": 1798268751.0
+    },
+    {
+      "id": "BBC News-9186383577856250034",
+      "source": "BBC News",
+      "title": "Japan's defence minister admits failures over soldier's death",
       "excerpt": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 4h",
+      "time": "Il y a 10h",
       "pubDate": 1798261800.0
     },
     {
-      "id": "NPR--932290525953234002",
+      "id": "BBC News-3703339177210289642",
+      "source": "BBC News",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "excerpt": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 15h",
+      "pubDate": 1798243340.0
+    },
+    {
+      "id": "NPR-6070360064627805768",
       "source": "NPR",
       "title": "Faith leaders warn AI personhood would harm society",
       "excerpt": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter...",
       "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-      "time": "Il y a 11h",
+      "time": "Il y a 17h",
       "pubDate": 1798237400.0
     },
     {
-      "id": "BBC News--5797794551931416645",
+      "id": "BBC News-398092301661596027",
       "source": "BBC News",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "excerpt": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 12h",
-      "pubDate": 1798233305.0
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "excerpt": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 18h",
+      "pubDate": 1798232464.0
     },
     {
-      "id": "BBC News-3724296922253375273",
-      "source": "BBC News",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "excerpt": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 14h",
-      "pubDate": 1798226798.0
-    },
-    {
-      "id": "NPR-5092385379784861755",
+      "id": "NPR--1210356843905355960",
       "source": "NPR",
       "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
       "excerpt": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
       "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
-      "time": "Il y a 14h",
+      "time": "Il y a 21h",
       "pubDate": 1798224632.0
     },
     {
-      "id": "BBC News-2819440964633656733",
-      "source": "BBC News",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "excerpt": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 16h",
-      "pubDate": 1798220562.0
-    },
-    {
-      "id": "NPR--3341130584521909010",
+      "id": "NPR--3740842455798810367",
       "source": "NPR",
       "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
       "excerpt": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
       "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-      "time": "Il y a 16h",
+      "time": "Il y a 22h",
       "pubDate": 1798220024.0
     },
     {
-      "id": "BBC News-892220576203603659",
-      "source": "BBC News",
-      "title": "China warns of global economic chaos over US chip law",
-      "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 19h",
-      "pubDate": 1798207280.0
-    },
-    {
-      "id": "NPR-1182596541367034074",
+      "id": "NPR-5662678184114774597",
       "source": "NPR",
       "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
       "excerpt": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
       "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-      "time": "Il y a 21h",
+      "time": "Il y a 1j",
       "pubDate": 1798201297.0
     },
     {
-      "id": "NPR-835404072251345747",
-      "source": "NPR",
-      "title": "How AI companies can avoid paying their fair share",
-      "excerpt": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-      "time": "Il y a 21h",
-      "pubDate": 1798200000.0
-    },
-    {
-      "id": "NPR--4527080981526530808",
-      "source": "NPR",
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "excerpt": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-      "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-      "time": "Il y a 22h",
-      "pubDate": 1798196202.0
-    },
-    {
-      "id": "NPR-3657437831199696989",
-      "source": "NPR",
-      "title": "How 'love thy neighbor' became a political rallying cry",
-      "excerpt": "The message is known as Jesus'  \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political m...",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
-      "time": "Il y a 23h",
-      "pubDate": 1798192800.0
-    },
-    {
-      "id": "NPR-1033255216286833929",
-      "source": "NPR",
-      "title": "Morning news brief",
-      "excerpt": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
-      "time": "Il y a 23h",
-      "pubDate": 1798192056.0
-    },
-    {
-      "id": "NPR-4124347376899748063",
-      "source": "NPR",
-      "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
-      "excerpt": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique...",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
-      "time": "Il y a 23h",
-      "pubDate": 1798192027.0
-    },
-    {
-      "id": "BBC News-3387167530981615257",
+      "id": "BBC News-4328299375341317593",
       "source": "BBC News",
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
       "excerpt": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
@@ -480,25 +501,16 @@
       "pubDate": 1798158148.0
     },
     {
-      "id": "The Guardian--89214537895353707",
+      "id": "The Guardian--8791849093061252547",
       "source": "The Guardian",
       "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
       "excerpt": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending...",
       "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-      "time": "Il y a 1j",
+      "time": "Il y a 2j",
       "pubDate": 1798125835.0
     },
     {
-      "id": "The Guardian--6283392048513306356",
-      "source": "The Guardian",
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "excerpt": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced  Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay...",
-      "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "time": "Il y a 2j",
-      "pubDate": 1798065992.0
-    },
-    {
-      "id": "The Guardian--1941484630634246686",
+      "id": "The Guardian-8944641669553820356",
       "source": "The Guardian",
       "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
       "excerpt": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more t...",
@@ -507,7 +519,7 @@
       "pubDate": 1798059341.0
     },
     {
-      "id": "The Guardian--281272176136056778",
+      "id": "The Guardian-7139966240307830838",
       "source": "The Guardian",
       "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
       "excerpt": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of the...",
@@ -516,23 +528,14 @@
       "pubDate": 1798005625.0
     },
     {
-      "id": "The Guardian-2750906753311840884",
+      "id": "The Guardian--6014944689029466696",
       "source": "The Guardian",
       "title": "US homeland security orders Somali refugees to leave country or be deported",
       "excerpt": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face d...",
       "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
       "time": "Il y a 3j",
       "pubDate": 1797987317.0
-    },
-    {
-      "id": "The Guardian--2308653901511859666",
-      "source": "The Guardian",
-      "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-      "excerpt": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told t...",
-      "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-      "time": "Il y a 4j",
-      "pubDate": 1797915656.0
     }
   ],
-  "lastUpdate": "2026-12-26T09:42:47.950436"
+  "lastUpdate": "2026-12-26T15:54:15.614402"
 }
