@@ -1,39 +1,84 @@
 {
   "francophone": [
     {
-      "id": "Libération--4172267698393751605",
+      "id": "Le Monde-1523964155481377002",
+      "source": "Le Monde",
+      "title": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba, tandis que Donald Trump entretient le doute sur une possible opération",
+      "excerpt": "« Nous ne pouvons pas laisser ce président plonger notre nation dans un énième conflit militaire anticonstitutionnel et irréfléchi », a écrit le sénateur démocrate Cory Booker, membre de la commission...",
+      "link": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html",
+      "time": "Il y a 49 min",
+      "pubDate": 1798413304.0
+    },
+    {
+      "id": "Libération--1649927450360926960",
       "source": "Libération",
-      "title": "«On a éveillé des consciences qui étaient en dormance» : la marche antiraciste de 800 kilomètres entamée à Marseille est arrivée à Trappes",
+      "title": "En Serbie, le candidat Radomir Saicic scelle la victoire de la Liste étudiante",
+      "excerpt": "Sans surprise et avec une faible participation, Radomir Saicic a confortablement été élu Président de Serbie, un poste honorifique, deux mois après la victoire de la Liste étudiante aux législatives,...",
+      "link": "https://www.liberation.fr/international/europe/en-serbie-le-candidat-radomir-saicic-scelle-la-victoire-de-la-liste-etudiante-20261227_AJHMU4VBXRF4XMV7X4DGQ57VYQ/",
+      "time": "Il y a 1h",
+      "pubDate": 1798410228.0
+    },
+    {
+      "id": "Le Monde--4646315058145740849",
+      "source": "Le Monde",
+      "title": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Mykolaïv, dans le sud du pays, s’alourdit à deux morts et quatre blessés",
+      "excerpt": "Une femme de 74 ans, blessée lors de l’attaque menée dimanche contre cette ville, est morte à l’hôpital, a annoncé l’administration militaire régionale.",
+      "link": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-russe-a-mykolaiv-dans-le-sud-du-pays-s-alourdit-a-deux-morts-et-quatre-blesses_6825724_3210.html",
+      "time": "Il y a 1h",
+      "pubDate": 1798409981.0
+    },
+    {
+      "id": "France Info--701821103044065124",
+      "source": "France Info",
+      "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant tué par une frappe israélienne",
+      "excerpt": "Le mouvement pro iranien exerce également une pression sur le gouvernement libanais qui souhaite le désarmer.",
+      "link": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_8346281.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 2h",
+      "pubDate": 1798409049.0
+    },
+    {
+      "id": "Le Monde--5258474752301469450",
+      "source": "Le Monde",
+      "title": "Une sélection de livres de poche : Nathalie Azoulai, Albert Camus, Laurent Joly, Sabri Louatah, Stephan Zweig…",
+      "excerpt": "Les recommandations du « Monde des livres », parmi les récentes parutions en format poche.",
+      "link": "https://www.lemonde.fr/critique-litteraire/article/2026/12/27/une-selection-de-livres-de-poche-nathalie-azoulai-albert-camus-laurent-joly-sabri-louatah-stephan-zweig_6825909_5473203.html",
+      "time": "Il y a 2h",
+      "pubDate": 1798408807.0
+    },
+    {
+      "id": "France Info--7719220460927840187",
+      "source": "France Info",
+      "title": "Le mouvement étudiant revendique la victoire de son candidat Radomir Saicic à la présidentielle serbe",
+      "excerpt": "Le scrutin a été marqué par une participation très faible, autour de 30%.",
+      "link": "https://www.franceinfo.fr/monde/europe/le-mouvement-etudiant-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-serbe_8346332.html#xtor=RSS-3-[lestitres]",
+      "time": "Il y a 3h",
+      "pubDate": 1798403898.0
+    },
+    {
+      "id": "Libération-1687003810780729295",
+      "source": "Libération",
+      "title": "«On a éveillé des consciences qui étaient en dormance» : la marche antiraciste entamée à Marseille est arrivée à Trappes",
       "excerpt": "Partis fin novembre, les participants de la «marche pour le vivre ensemble», lancée dans l’esprit de la «Marche des beurs» de 1983, ont rallié dimanche 27 décembre au soir les deux villes des Yvelines...",
       "link": "https://www.liberation.fr/societe/on-a-eveille-des-consciences-qui-etaient-en-dormance-la-marche-antiraciste-de-800-kilometres-entamee-a-marseille-est-arrivee-a-trappes-20261227_AHCU7YTOHBFPZEHPSRWBP4MBJ4/",
-      "time": "Il y a 5 min",
+      "time": "Il y a 3h",
       "pubDate": 1798402882.0
     },
     {
-      "id": "Le Monde-6421419256942932822",
+      "id": "Le Monde--6517209347673374647",
       "source": "Le Monde",
-      "title": "Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal",
-      "excerpt": "Le canal traversant la commune de Bauzemont, où les gendarmes ont découvert la trottinette électrique, la cigarette électronique ainsi que le téléphone portable de la mineure de 15 ans, est au centre...",
-      "link": "https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-se-poursuivent-avec-une-vaste-operation-de-vidange-d-un-canal_6825864_3225.html",
-      "time": "Il y a 12 min",
-      "pubDate": 1798402463.0
-    },
-    {
-      "id": "Le Monde--6560203354023303848",
-      "source": "Le Monde",
-      "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant ; des routes de nouveau bloquées",
-      "excerpt": "Des partisans du mouvement pro-iranien ont de nouveau bloqué dimanche, dans la soirée, d’importantes routes de la capitale, selon les organisateurs.",
+      "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son chef militaire ; des routes de nouveau bloquées",
+      "excerpt": "Des partisans du mouvement pro-iranien ont de nouveau bloqué dimanche, dans la soirée, d’importantes routes de la capitale après les funérailles de Bilal Abou Issa, tué samedi dans une frappe israélie...",
       "link": "https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html",
-      "time": "Il y a 20 min",
+      "time": "Il y a 3h",
       "pubDate": 1798401960.0
     },
     {
-      "id": "Le Monde--2484745595627474059",
+      "id": "Le Monde--2704351986873131512",
       "source": "Le Monde",
       "title": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
       "excerpt": "Le 23 décembre, ce missile chargé d’explosifs avait pénétré dans l’espace aérien finlandais depuis la Russie, et avait été traqué pendant trente-cinq minutes par des avions de chasse F/A-18 Hornet ava...",
       "link": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html",
-      "time": "Il y a 37 min",
+      "time": "Il y a 4h",
       "pubDate": 1798400934.0,
       "sources": [
         "Le Monde",
@@ -43,441 +88,396 @@
       "sourceCount": 2
     },
     {
-      "id": "France Info-4445169082777620908",
+      "id": "France Info-8940656766826285853",
       "source": "France Info",
       "title": "La Grande-Motte : une fillette de 7 ans meurt après avoir été projetée d'un manège",
       "excerpt": "Une petite fille de 7 ans est morte ce dimanche 27 décembre à La Grande-Motte. Elle aurait chuté d’un manège. La personne chargée de la sécurité a été placée en garde à vue, tout comme le propriétaire...",
       "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/la-grande-motte-une-fillette-de-7-ans-meurt-apres-avoir-ete-projetee-d-un-manege_8346293.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 55 min",
+      "time": "Il y a 4h",
       "pubDate": 1798399880.0
     },
     {
-      "id": "Libération-1355938200901607812",
+      "id": "Libération--4348172749374316867",
       "source": "Libération",
       "title": "Quoi qu’en dise le RN et Marine Le Pen, l’Europe reste un rêve pertinent",
       "excerpt": "Malgré les garde-fous et les discours rassuristes, la France enclencherait une dynamique catastrophique pour le projet et les idéaux européens en basculant à l’extrême droite.",
       "link": "https://www.liberation.fr/idees-et-debats/editorial/quoi-quen-dise-le-rn-et-marine-le-pen-leurope-reste-un-reve-pertinent-20261227_CAPD25BYFRDMVPGBM4CESCRJ7E/",
-      "time": "Il y a 1h",
+      "time": "Il y a 5h",
       "pubDate": 1798397890.0
     },
     {
-      "id": "Libération-2076729524448879329",
+      "id": "Libération-5501205086596865705",
       "source": "Libération",
       "title": "Une fillette de 6 ans meurt dans un accident de manège la Grande-Motte",
       "excerpt": "La jeune victime serait tombée d’un manège de type «chenille», avant d’être percutée par un wagon. Une enquête a été ouverte et des personnes ont été placées en garde à vue, selon le parquet de Montpe...",
       "link": "https://www.liberation.fr/societe/une-fillette-de-6-ans-meurt-dans-un-accident-de-manege-a-la-grande-motte-20261227_AHS4WI7TRFAXRHFZDFEGDYP27Y/",
-      "time": "Il y a 1h",
+      "time": "Il y a 5h",
       "pubDate": 1798397134.0
     },
     {
-      "id": "Le Monde-6990423871842723392",
+      "id": "Le Monde-5058029035003673726",
       "source": "Le Monde",
       "title": "Le Cameroun sidéré après la bousculade meurtrière lors d’un concert du rappeur français Tiakola",
       "excerpt": "Au moins 21 personnes sont mortes samedi 26 décembre au cours d’un mouvement de foule qui s’est produit à l’entrée du stade de Yaoundé où devait se produire l’artiste. Après un autre concert à l’organ...",
       "link": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
-      "time": "Il y a 2h",
+      "time": "Il y a 5h",
       "pubDate": 1798395642.0
     },
     {
-      "id": "Libération-4609412915876903758",
+      "id": "Libération--3853186688111855858",
       "source": "Libération",
       "title": "«Ils nous ont abandonnés» : clap de fin pour le BHV, après 170 ans d’histoire",
       "excerpt": "L’emblématique magasin parisien a ouvert ses portes pour la dernière fois ce dimanche. Dans les rayons quasiment vides de l’établissement du Marais, badauds nostalgiques et acheteurs à la recherche d’...",
       "link": "https://www.liberation.fr/economie/ils-nous-ont-abandonnes-clap-de-fin-pour-le-bhv-apres-170-ans-dhistoire-20261227_6JV57YM37BGJ3JC6BSUOICQUXM/",
-      "time": "Il y a 2h",
+      "time": "Il y a 5h",
       "pubDate": 1798395620.0
     },
     {
-      "id": "Libération--8485235171733123500",
+      "id": "Libération--4490679234981845051",
       "source": "Libération",
       "title": "Disparition de Joy Valentin : affaires retrouvées, canal vidé… Ce que l’on sait des recherches en Meurthe-et-Moselle",
       "excerpt": "L’adolescente de 15 ans a quitté son domicile la veille de Noël. Ses affaires ont été retrouvées dans un canal près de chez elle. Les autorités disent privilégier «la piste accidentelle», tandis que s...",
       "link": "https://www.liberation.fr/societe/police-justice/meurthe-et-moselle-mobilisation-pour-retrouver-joy-une-adolescente-disparue-la-nuit-de-noel-20261226_HSVFRAXVTVA3ZCD6UEKE5VAIOA/",
-      "time": "Il y a 2h",
+      "time": "Il y a 6h",
       "pubDate": 1798394473.0
     },
     {
-      "id": "Le Monde--8308409012545388625",
+      "id": "Le Monde--7797544219645497009",
       "source": "Le Monde",
       "title": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
       "excerpt": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et...",
       "link": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
-      "time": "Il y a 2h",
+      "time": "Il y a 6h",
       "pubDate": 1798394405.0
     },
     {
-      "id": "Libération-3842574784612120584",
+      "id": "Libération-8924756919406257394",
       "source": "Libération",
       "title": "Israël : contesté dans la rue et pressé par ses alliés, Gadi Eisenkot court contre la montre",
       "excerpt": "Mis sous pression par la rue, où les manifestations orchestrées par Benyamin Nétanyahou se font de plus en plus violentes, le nouveau Premier ministre israélien doit aussi répondre de ses engagements...",
       "link": "https://www.liberation.fr/international/moyen-orient/conteste-dans-la-rue-et-presse-par-ses-allies-eisenkot-court-contre-la-montre-20261227_5JTQ2R3RNZANVIY2GQ2FCHALI4/",
-      "time": "Il y a 2h",
+      "time": "Il y a 6h",
       "pubDate": 1798394100.0
     },
     {
-      "id": "Libération--6368093057288272199",
+      "id": "Libération--6922598598432730260",
       "source": "Libération",
       "title": "Frappes israéliennes au Liban : «Le Hezbollah est très affaibli»",
       "excerpt": "Le chercheur spécialiste du Moyen-Orient David Rigoulet-Roze revient sur le contexte des bombardements survenus samedi 26 et dimanche 27 décembre et qui ont coûté la vie au chef militaire de la milice...",
       "link": "https://www.liberation.fr/international/moyen-orient/frappes-israeliennes-au-liban-le-hezbollah-est-tres-affaibli-20261227_AOGCRGXY3FFKHENGCUDZJP7BQQ/",
-      "time": "Il y a 2h",
+      "time": "Il y a 6h",
       "pubDate": 1798394068.0
     },
     {
-      "id": "Le Monde--6243331506964588649",
-      "source": "Le Monde",
-      "title": "EN DIRECT, guerre en Ukraine : Kiev affirme avoir abattu 127 des 161 drones russes envoyés dimanche",
-      "excerpt": "« L’attaque se poursuit », selon l’armée de l’air ukrainienne. La Russie a pour sa part déclaré avoir intercepté 16 drones ukrainiens dimanche.",
-      "link": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-kiev-affirme-avoir-abattu-127-des-161-drones-russes-envoyes-dimanche_6825724_3210.html",
-      "time": "Il y a 2h",
-      "pubDate": 1798393899.0
-    },
-    {
-      "id": "Libération-3225602317464148327",
+      "id": "Libération--5719616658945826383",
       "source": "Libération",
       "title": "Le champion français de l’intelligence artificielle Mistral AI victime d’une cyberattaque",
       "excerpt": "L’entreprise a reconnu ce dimanche auprès de «Libération» «l’accès non autorisé de tiers» à «une part très mineure de son infrastructure». Selon le site spécialisé «FrenchBreaches», la faille pourrait...",
       "link": "https://www.liberation.fr/economie/economie-numerique/le-champion-francais-de-lintelligence-artificielle-mistral-ai-victime-dune-cyberattaque-20261227_RJ4GHAD7QZELFAG5DJ5K47J3FM/",
-      "time": "Il y a 3h",
+      "time": "Il y a 6h",
       "pubDate": 1798392262.0
     },
     {
-      "id": "France Info--259664825803222072",
+      "id": "France Info-78850030619363313",
       "source": "France Info",
       "title": "Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
       "excerpt": "Le chanteur, \"profondément bouleversé\" a annoncé l'annulation du reste de sa tournée en Afrique.",
       "link": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 3h",
+      "time": "Il y a 6h",
       "pubDate": 1798391704.0
     },
     {
-      "id": "France Info-3929896149884385609",
+      "id": "France Info--1311911351191323056",
       "source": "France Info",
       "title": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?",
       "excerpt": "L'adolescente est décrite par son père, Cédric Valentin, comme \"bien dans sa tête\". Convaincu qu'il ne s'agit pas d'une fugue, il ne comprend pas ce qui a poussé sa fille \"à sortir à cette heure en pl...",
       "link": "https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 3h",
+      "time": "Il y a 6h",
       "pubDate": 1798391630.0
     },
     {
-      "id": "Le Monde-1544542391332871199",
-      "source": "Le Monde",
-      "title": "Ce qu’il faut retenir de l’actualité du week-end des 26 et 27 décembre",
-      "excerpt": "Vous n’avez pas suivi l’actualité ces derniers jours ? Voici ce qu’il s’est passé pendant ces dernières quarante-huit heures.",
-      "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-26-et-27-decembre_6825897_4355770.html",
-      "time": "Il y a 3h",
-      "pubDate": 1798390817.0
-    },
-    {
-      "id": "France Info-8231117237713206263",
-      "source": "France Info",
-      "title": "Frappes israéliennes au Liban : le Hezbollah promet que la mort de son chef militaire aura de \"dangereuses conséquences\" pour la région",
-      "excerpt": "L'Etat hébreu a frappé à nouveau dimanche un secteur dans l'est du Liban, alors que des bombardements de la veille ont tué Mohammad Ali Sharaf.",
-      "link": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 3h",
-      "pubDate": 1798389968.0
-    },
-    {
-      "id": "Libération-247136391594910975",
+      "id": "Libération-6957259431995731501",
       "source": "Libération",
       "title": "Disparition de Joy Valentin, fermeture du BHV, tensions en Israël… L’actu de ce week-end des 26 et 27 décembre",
       "excerpt": "La rédaction de «Libération» récapitule les principales actualités du week-end.",
       "link": "https://www.liberation.fr/international/disparition-de-joy-valentin-fermeture-du-bhv-tensions-en-israel-lactu-de-ce-week-end-des-26-et-27-decembre-20261227_5IEPN4GNK5CBNGS3PUEN4QB5FM/",
-      "time": "Il y a 3h",
+      "time": "Il y a 7h",
       "pubDate": 1798389051.0
     },
     {
-      "id": "France Info-5150088966351629453",
+      "id": "France Info--277621170454762638",
       "source": "France Info",
       "title": "A Lisieux, un homme en garde à vue pour avoir fait des saluts nazis et proféré des menaces d’attentat",
       "excerpt": "L'homme, âgé de 54 ans et connu des services de police, était dans un train au moment des faits.",
       "link": "https://www.franceinfo.fr/faits-divers/un-homme-en-garde-a-vue-a-lisieux-pour-avoir-fait-des-saluts-nazis-et-profere-des-menaces-d-attentat_8346116.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 4h",
+      "time": "Il y a 7h",
       "pubDate": 1798388349.0
     },
     {
-      "id": "Libération-2778781389854459349",
-      "source": "Libération",
-      "title": "«Une opposition franche et idéologique» : comment l’Europe se prépare à l’éventuel «choc» de Marine Le Pen à l’Elysée",
-      "excerpt": "La candidate d’extrême droite a promis d’engager un «bras de fer» avec l’UE si elle était élue, notamment sur les questions budgétaires. Face à cette hostilité assumée et au flou sur les méthodes util...",
-      "link": "https://www.liberation.fr/politique/elections/une-opposition-franche-et-ideologique-comment-leurope-se-prepare-a-leventuel-choc-de-marine-le-pen-a-lelysee-20261227_M333EU5ST5DWZPYU372E4GL5DY/",
-      "time": "Il y a 4h",
-      "pubDate": 1798388205.0
-    },
-    {
-      "id": "Le Monde-8983582091364635972",
+      "id": "Le Monde-9202556039775673906",
       "source": "Le Monde",
       "title": "Comment les chercheurs parviennent à dater l’histoire du vivant avec l’ADN",
       "excerpt": "Les études utilisant le concept d’horloge moléculaire pour dater l’apparition de grandes lignées du vivant, des chauves-souris aux crocodiles, se multiplient, car les fossiles ne peuvent pas tout dire...",
       "link": "https://www.lemonde.fr/sciences/article/2026/12/27/comment-les-chercheurs-parviennent-a-dater-l-histoire-du-vivant-avec-l-adn_6825890_1650684.html",
-      "time": "Il y a 4h",
-      "pubDate": 1798387216.0
+      "time": "Il y a 8h",
+      "pubDate": 1798387207.0
     },
     {
-      "id": "France Info-6860548914550751889",
+      "id": "France Info-5981358404310558453",
       "source": "France Info",
       "title": "\"De la neige s'apparentant à des giboulées\" : quelles régions pourront être concernées par des chutes de neige autour du Nouvel An ?",
       "excerpt": "Une vague de températures froides s'imposera en cette fin d'année 2026, avec de la neige \"possible\" à l'aube du jour de l'An, sur les hauteurs et les côtes de la Manche.",
       "link": "https://www.franceinfo.fr/environnement/meteo/de-la-neige-s-apparentant-a-des-giboulees-quelles-regions-pourront-etre-concernees-par-des-chutes-de-neige-autour-du-nouvel-an_8345984.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 5h",
+      "time": "Il y a 9h",
       "pubDate": 1798383711.0
     },
     {
-      "id": "France Info-7701256078589354872",
+      "id": "France Info--4971306074170205275",
       "source": "France Info",
       "title": "Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7",
       "excerpt": "Kiev est à la recherche d'alternatives aux missiles occidentaux et à son système Flamingo facilement abattable.",
       "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 5h",
+      "time": "Il y a 9h",
       "pubDate": 1798382101.0
     },
     {
-      "id": "France Info--29939669632713193",
+      "id": "France Info-927606876780445680",
       "source": "France Info",
       "title": "Clap de fin pour le BHV de Paris après 170 ans d’existence",
       "excerpt": "Après 170 ans d’existence, le BHV, magasin emblématique de la capitale, ferme définitivement ses portes ce dimanche 27 décembre, faute de repreneur. Déserté par les clients et placé en redressement ju...",
       "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 7h",
+      "time": "Il y a 11h",
       "pubDate": 1798375318.0
     },
     {
-      "id": "Le Monde-6998424793720778090",
+      "id": "Le Monde-6000464127508364985",
       "source": "Le Monde",
       "title": "La part de mystère de Nathan Fielder, coréalisateur de « You Can See Everything », le documentaire dont tout le monde parle",
       "excerpt": "Nommé aux Oscars pour son film, le réalisateur, acteur et humoriste canadien âgé de 43 ans est passé maître dans l’art de brouiller les frontières entre le réel et la simulation.",
       "link": "https://www.lemonde.fr/culture/article/2026/12/27/la-part-de-mystere-de-nathan-fielder-corealisateur-de-you-can-see-everything-le-documentaire-dont-tout-le-monde-parle_6825873_3246.html",
-      "time": "Il y a 8h",
+      "time": "Il y a 12h",
       "pubDate": 1798372804.0
     },
     {
-      "id": "Le Monde--4751603703608912444",
+      "id": "Le Monde--6374006476168264451",
       "source": "Le Monde",
       "title": "« StravaLeaks » : comment « Le Monde » a enquêté sur les déplacements indiscrets d’agents de sécurité de Vladimir Poutine",
       "excerpt": "Des données disponibles publiquement sur l’application sportive ont permis de constater, lors d’absences du président russe en août 2025, que l’un de ses gardes du corps courait près de luxueuses vill...",
       "link": "https://www.lemonde.fr/videos/video/2026/12/27/stravaleaks-comment-le-monde-a-enquete-sur-les-deplacements-indiscrets-d-agents-de-securite-de-vladimir-poutine_6825868_1669088.html",
-      "time": "Il y a 9h",
+      "time": "Il y a 13h",
       "pubDate": 1798369208.0
-    },
-    {
-      "id": "France Info--429158323219554366",
-      "source": "France Info",
-      "title": "Dans la Somme, un jeune homme de 17 ans tué par un tir de fusil lors d'une partie de chasse en famille",
-      "excerpt": "Les circonstances du drame sont encore à éclaircir. Une enquête a été ouverte et les investigations sont confiées à la brigade de recherches de la gendarmerie d’Abbeville, rapporte ICI Picardie.",
-      "link": "https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 9h",
-      "pubDate": 1798368120.0
     }
   ],
   "anglophone": [
     {
-      "id": "BBC News--1332071421721346766",
-      "source": "BBC News",
-      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-      "excerpt": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 24 min",
-      "pubDate": 1798401699.0
-    },
-    {
-      "id": "The Guardian-3715621560622880282",
-      "source": "The Guardian",
-      "title": "Caribbean countries offer to mediate talks between Cuba and the US",
-      "excerpt": "Caricom regional bloc says it ‘stands ready to engage’ with both governments amid tensions The Caribbean Community (Caricom) on Sunday offered to mediate talks between Cuba and the US, as speculation...",
-      "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-      "time": "Il y a 34 min",
-      "pubDate": 1798401134.0
-    },
-    {
-      "id": "NPR--2065003850132692194",
-      "source": "NPR",
-      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-      "excerpt": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
-      "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-      "time": "Il y a 1h",
-      "pubDate": 1798398458.0
-    },
-    {
-      "id": "BBC News--3714698091698783430",
+      "id": "BBC News-4685204614154119703",
       "source": "BBC News",
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "excerpt": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
       "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 2h",
-      "pubDate": 1798395517.0
+      "time": "Il y a 1h",
+      "pubDate": 1798411074.0
     },
     {
-      "id": "BBC News-5006455386621952350",
-      "source": "BBC News",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "excerpt": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 2h",
-      "pubDate": 1798393870.0
-    },
-    {
-      "id": "The Guardian--6853371068413096539",
-      "source": "The Guardian",
-      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-      "excerpt": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌b...",
-      "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-      "time": "Il y a 3h",
-      "pubDate": 1798390103.0
-    },
-    {
-      "id": "BBC News--6370612432068007664",
-      "source": "BBC News",
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "excerpt": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 4h",
-      "pubDate": 1798387779.0
-    },
-    {
-      "id": "BBC News--2510825602689850700",
+      "id": "BBC News-6338543007028657564",
       "source": "BBC News",
       "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
       "excerpt": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
       "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 4h",
-      "pubDate": 1798385835.0
+      "time": "Il y a 2h",
+      "pubDate": 1798408531.0
     },
     {
-      "id": "NPR-8442072444570947965",
+      "id": "The Guardian-1193166945949263535",
+      "source": "The Guardian",
+      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+      "excerpt": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox <a href=\"https://www.theguardian.com/us-news/donaldtrump\">Donald Trump</a> reportedly cas...",
+      "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "time": "Il y a 2h",
+      "pubDate": 1798408049.0
+    },
+    {
+      "id": "NPR-3149429723015574812",
+      "source": "NPR",
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "excerpt": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U...",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "time": "Il y a 2h",
+      "pubDate": 1798405930.0
+    },
+    {
+      "id": "BBC News--1969396542823434946",
+      "source": "BBC News",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "excerpt": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 2h",
+      "pubDate": 1798405728.0
+    },
+    {
+      "id": "NPR-3678243118535758549",
+      "source": "NPR",
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "excerpt": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+      "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "time": "Il y a 4h",
+      "pubDate": 1798398458.0
+    },
+    {
+      "id": "BBC News--4050298261081058436",
+      "source": "BBC News",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "excerpt": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 6h",
+      "pubDate": 1798393870.0
+    },
+    {
+      "id": "The Guardian-6356635582051064845",
+      "source": "The Guardian",
+      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+      "excerpt": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌b...",
+      "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "time": "Il y a 7h",
+      "pubDate": 1798390103.0
+    },
+    {
+      "id": "BBC News--6650544559765845841",
+      "source": "BBC News",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "excerpt": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 7h",
+      "pubDate": 1798387779.0
+    },
+    {
+      "id": "NPR-4662147592875426974",
       "source": "NPR",
       "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
       "excerpt": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
       "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-      "time": "Il y a 5h",
+      "time": "Il y a 9h",
       "pubDate": 1798383407.0
     },
     {
-      "id": "BBC News-4569263105402220381",
+      "id": "BBC News--7934543475614068123",
       "source": "BBC News",
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "excerpt": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
       "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 6h",
+      "time": "Il y a 10h",
       "pubDate": 1798378478.0
     },
     {
-      "id": "BBC News-935635990228917784",
+      "id": "BBC News--8435262706179229481",
       "source": "BBC News",
       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
       "excerpt": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
       "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 8h",
+      "time": "Il y a 12h",
       "pubDate": 1798372872.0
     },
     {
-      "id": "NPR-3223556622447906751",
+      "id": "NPR-2228726410495813404",
       "source": "NPR",
       "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
       "excerpt": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
       "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
-      "time": "Il y a 8h",
+      "time": "Il y a 12h",
       "pubDate": 1798372800.0
     },
     {
-      "id": "The Guardian--9170009460971491552",
+      "id": "The Guardian--948480762117059269",
       "source": "The Guardian",
       "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
       "excerpt": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of...",
       "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "time": "Il y a 8h",
+      "time": "Il y a 12h",
       "pubDate": 1798370839.0
     },
     {
-      "id": "NPR-3640989174644067703",
+      "id": "NPR--4652187697098795538",
       "source": "NPR",
       "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
       "excerpt": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
       "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
-      "time": "Il y a 10h",
+      "time": "Il y a 14h",
       "pubDate": 1798365660.0
     },
     {
-      "id": "NPR-6316020771485864458",
+      "id": "NPR--7776384700459137800",
       "source": "NPR",
       "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
       "excerpt": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
       "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
-      "time": "Il y a 10h",
+      "time": "Il y a 14h",
       "pubDate": 1798365600.0
     },
     {
-      "id": "NPR-3565126764729123467",
+      "id": "NPR--5492697588384085275",
       "source": "NPR",
       "title": "The president is now in charge of picking the head of the Copyright Office",
       "excerpt": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
       "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-      "time": "Il y a 10h",
+      "time": "Il y a 14h",
       "pubDate": 1798365600.0
     },
     {
-      "id": "BBC News--5932974960585012608",
+      "id": "BBC News--5085673452218308662",
       "source": "BBC News",
       "title": "Beirut flights to resume after street protests stopped air travel",
       "excerpt": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 11h",
+      "time": "Il y a 14h",
       "pubDate": 1798363083.0
     },
     {
-      "id": "BBC News--3639723780806320883",
+      "id": "BBC News-8897783597496417864",
       "source": "BBC News",
       "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "excerpt": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 11h",
+      "time": "Il y a 14h",
       "pubDate": 1798362838.0
     },
     {
-      "id": "BBC News-5011955556584262349",
+      "id": "BBC News-4806860076337174945",
       "source": "BBC News",
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "excerpt": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
       "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 11h",
+      "time": "Il y a 15h",
       "pubDate": 1798360391.0
     },
     {
-      "id": "NPR--7604193479725284744",
+      "id": "NPR-1079875900568055386",
       "source": "NPR",
       "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
       "excerpt": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 1...",
       "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-      "time": "Il y a 12h",
+      "time": "Il y a 16h",
       "pubDate": 1798356689.0
     },
     {
-      "id": "NPR-6211854828202828924",
+      "id": "NPR-1342027544118249772",
       "source": "NPR",
       "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
       "excerpt": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a thr...",
       "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-      "time": "Il y a 16h",
+      "time": "Il y a 19h",
       "pubDate": 1798345520.0
     },
     {
-      "id": "NPR--8429853505617607952",
+      "id": "NPR--2716822277622058691",
       "source": "NPR",
       "title": "Nor'easter could disrupt travel as millions head home after Christmas",
       "excerpt": "A powerful nor'easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service.",
       "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-      "time": "Il y a 20h",
+      "time": "Il y a 1j",
       "pubDate": 1798327851.0
     },
     {
-      "id": "NPR-7428476087065123557",
-      "source": "NPR",
-      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-      "excerpt": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-      "time": "Il y a 1j",
-      "pubDate": 1798305196.0
-    },
-    {
-      "id": "The Guardian--2873134252958269485",
+      "id": "The Guardian--1070724449838811122",
       "source": "The Guardian",
       "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
       "excerpt": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have lon...",
@@ -486,7 +486,7 @@
       "pubDate": 1798282821.0
     },
     {
-      "id": "The Guardian-7507011959162338591",
+      "id": "The Guardian--8532668980096064109",
       "source": "The Guardian",
       "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
       "excerpt": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean <ul><li><a href=\"https://guardian.ctdonate.org/\"><strong>Donate to the chari...",
@@ -495,7 +495,7 @@
       "pubDate": 1798272017.0
     },
     {
-      "id": "The Guardian--3031991219266585424",
+      "id": "The Guardian--2228609930405058446",
       "source": "The Guardian",
       "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
       "excerpt": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to t...",
@@ -504,7 +504,7 @@
       "pubDate": 1798270053.0
     },
     {
-      "id": "The Guardian--4000314647110615667",
+      "id": "The Guardian--2790415543030248361",
       "source": "The Guardian",
       "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
       "excerpt": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake...",
@@ -513,7 +513,7 @@
       "pubDate": 1798269327.0
     },
     {
-      "id": "The Guardian-6714764486202118139",
+      "id": "The Guardian--589309419405694232",
       "source": "The Guardian",
       "title": "At least 14 die in retirement home fire in Brazil",
       "excerpt": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a l...",
@@ -522,16 +522,16 @@
       "pubDate": 1798262853.0
     },
     {
-      "id": "The Guardian-6411861737444856923",
+      "id": "The Guardian--8926651066067625479",
       "source": "The Guardian",
       "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
       "excerpt": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more t...",
       "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "time": "Il y a 3j",
+      "time": "Il y a 4j",
       "pubDate": 1798059341.0
     },
     {
-      "id": "The Guardian-3076791087238293288",
+      "id": "The Guardian--8268154655825563496",
       "source": "The Guardian",
       "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
       "excerpt": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of the...",
@@ -540,5 +540,5 @@
       "pubDate": 1798005625.0
     }
   ],
-  "lastUpdate": "2026-12-27T20:26:32.177122"
+  "lastUpdate": "2026-12-28T00:04:58.637062"
 }
