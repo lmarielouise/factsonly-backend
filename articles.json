@@ -1,39 +1,48 @@
 {
   "francophone": [
     {
-      "id": "Libération--4199974481959950972",
+      "id": "Le Monde--8148753058581871080",
+      "source": "Le Monde",
+      "title": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
+      "excerpt": "En réaction à ces intrusions répétées, qui peuvent mener à des vols de données personnelles, l’exécutif a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’emp...",
+      "link": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
+      "time": "Il y a 2h",
+      "pubDate": 1798767150.0
+    },
+    {
+      "id": "Le Monde-1891528674881234929",
+      "source": "Le Monde",
+      "title": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+      "excerpt": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidél...",
+      "link": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
+      "time": "Il y a 4h",
+      "pubDate": 1798760477.0
+    },
+    {
+      "id": "Libération-2826809467753037870",
       "source": "Libération",
       "title": "Pour ses ultimes vœux, Macron voit une France «plus forte», mais admet n’avoir «pas tout réussi»",
       "excerpt": "Entre souvenirs et perspectives, le chef de l’Etat s’est prévalu de plusieurs réformes, a mis en garde contre le racisme et a déclaré sa «fidélité» aux Français.",
       "link": "https://www.liberation.fr/politique/elections/en-dix-ans-nous-avons-change-de-monde-souligne-emmanuel-macron-pour-ses-ultimes-voeux-de-president-20261231_5BWUNDSFQNABHFH6ZSHCYXBYUQ/",
-      "time": "Il y a 2h",
+      "time": "Il y a 7h",
       "pubDate": 1798749022.0
     },
     {
-      "id": "France Info-9177845193001282152",
+      "id": "France Info--2286941614468870057",
       "source": "France Info",
       "title": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
       "excerpt": "Lors de ses traditionnels vœux du Nouvel An, Emmanuel Macron a admis n'avoir \"pas tout réussi\" en dix ans à l'Elysée. Avant de quitter le pouvoir, il a lancé un appel à l'unité, à la paix et à \"l'espr...",
       "link": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 3h",
+      "time": "Il y a 7h",
       "pubDate": 1798747674.0
     },
     {
-      "id": "Le Monde--5860109449298564271",
-      "source": "Le Monde",
-      "title": "EN DIRECT, Nouvel An 2027 | Emmanuel Macron reconnaît, lors de ses derniers vœux aux Français, qu’il n’a « pas tout réussi » en dix ans, et estime que « l’histoire jugera » son bilan",
-      "excerpt": "« Il y a des fonctions qui cessent, mais des fidélités qui restent », a aussi déclaré le chef de l’Etat avant la prochaine élection, à laquelle il ne peut se présenter.",
-      "link": "https://www.lemonde.fr/les-envies-du-monde/live/2026/12/31/en-direct-nouvel-an-2027-emmanuel-macron-reconnait-lors-de-ses-derniers-voeux-aux-francais-n-avoir-pas-tout-reussi-en-dix-ans-et-estime-que-l-histoire-jugera-son-bilan_6826987_6024727.html",
-      "time": "Il y a 4h",
-      "pubDate": 1798744183.0
-    },
-    {
-      "id": "Libération-2095749072609630696",
+      "id": "Libération--3714044771416211213",
       "source": "Libération",
       "title": "Quatre enquêtes ouvertes après des menaces de mort contre une figure du mouvement lycéen",
       "excerpt": "Nathanaël Combary, représentant de Renouveau lycéen, a déposé cinq plaintes depuis l’automne. Visé par des intimidations à caractère raciste et homophobe, il dit avoir notamment découvert des douilles...",
       "link": "https://www.liberation.fr/societe/police-justice/quatre-enquetes-ouvertes-apres-des-menaces-de-mort-contre-une-figure-du-mouvement-lyceen-20261231_42WVENXRUFAGNJYMDEYEDU2CEE/",
-      "time": "Il y a 5h",
+      "time": "Il y a 9h",
       "pubDate": 1798741585.0,
       "sources": [
         "Libération",
@@ -43,266 +52,311 @@
       "sourceCount": 2
     },
     {
-      "id": "Libération--5496280780203812638",
+      "id": "Libération--3835213268236297943",
       "source": "Libération",
       "title": "Cyberattaques : après plusieurs fuites, les sites du ministère de l’Intérieur normalement ouverts au public seront fermés pendant trois jours",
       "excerpt": "Un pirate informatique, qui revendique sa quatrième attaque contre des institutions françaises en une semaine, affirme avoir dérobé 70 000 scans de cartes d’identité et de passeports ce jeudi. Des vér...",
       "link": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/",
-      "time": "Il y a 5h",
+      "time": "Il y a 9h",
       "pubDate": 1798740712.0
     },
     {
-      "id": "Le Monde--3432575757958515177",
+      "id": "Le Monde-1160324742730132973",
       "source": "Le Monde",
       "title": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
       "excerpt": "En cas de difficultés financières, les contribuables ayant perçu une indemnité de licenciement ou de rupture conventionnelle pourront étaler le paiement du surplus d’impôt qui leur sera appliqué rétro...",
       "link": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
-      "time": "Il y a 5h",
+      "time": "Il y a 9h",
       "pubDate": 1798740080.0
     },
     {
-      "id": "Le Monde--8019121941561998912",
-      "source": "Le Monde",
-      "title": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
-      "excerpt": "Selon un communiqué de l’Assemblée, la plupart des données qui ont pu être extraites lors de la cyberattaque dans la nuit de mardi à mercredi « étaient déjà publiques ». Le site Internet devrait être...",
-      "link": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
-      "time": "Il y a 5h",
-      "pubDate": 1798739422.0
-    },
-    {
-      "id": "Libération-4363807593572657943",
+      "id": "Libération--3783553222050256008",
       "source": "Libération",
       "title": "Blocages et manifestations des étudiants : à Paris, les rassemblements interdits près des lycées et universités lors de la rentrée",
       "excerpt": "La préfecture de police de Paris a interdit «tout rassemblement non déclaré à proximité» de 20 lycées et 15 sites universitaires de la capitale, dès le lundi 4 janvier, date de la rentrée, et jusqu’au...",
       "link": "https://www.liberation.fr/societe/education/blocages-et-manifestations-des-etudiants-a-paris-les-rassemblements-interdits-pres-des-lycees-et-universites-lors-de-la-rentree-20261231_LAZW777MT5B7HFYRLRVLPE2GKY/",
-      "time": "Il y a 5h",
+      "time": "Il y a 10h",
       "pubDate": 1798739350.0
     },
     {
-      "id": "France Info--5757418421496971259",
+      "id": "France Info-1413179819348819997",
       "source": "France Info",
       "title": "Un double carambolage fait une trentaine de blessés dont 10 graves sur l'A64 dans les Pyrénées-Atlantiques",
       "excerpt": "Selon la gendarmerie, la météo a provoqué l'accident. Une partie de la circulation est totalement fermée entre Bayonne et Toulouse, après ce double carambolage survenu jeudi à hauteur de Lahontan (Pyr...",
       "link": "https://www.franceinfo.fr/faits-divers/accident/un-double-carambolage-fait-une-trentaine-de-blesses-dont-10-graves-sur-l-a64-dans-les-pyrenees-atlantiques_8351747.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 5h",
+      "time": "Il y a 10h",
       "pubDate": 1798738881.0
     },
     {
-      "id": "Libération-9131098037124553361",
+      "id": "Libération-41831959395678895",
       "source": "Libération",
       "title": "A Strasbourg, la cathédrale évacuée après qu’un homme a crié «Allah akbar», le suspect interpellé",
       "excerpt": "Plus tôt dans la journée, un autre homme avait été interpellé pour les mêmes faits dans une autre église de la ville. «On ne connaît pas les profils et de ce que j’en sais on n’était pas sur des actes...",
       "link": "https://www.liberation.fr/societe/a-strasbourg-la-cathedrale-evacuee-apres-quun-homme-a-crie-allah-akbar-le-suspect-interpelle-20261231_5BMVQSYOTRHUPAJEQY4HLJMWNE/",
-      "time": "Il y a 5h",
+      "time": "Il y a 10h",
       "pubDate": 1798738810.0
     },
     {
-      "id": "Libération--8532569082370119225",
+      "id": "Libération-7312405759213884226",
       "source": "Libération",
       "title": "Gaza : Israël donne jusqu’au 15 avril pour désarmer le Hamas, avant de se laisser le droit «d’agir par tous les moyens nécessaires»",
       "excerpt": "Le nouveau ministre israélien de la Défense, Avigdor Liberman, a prévenu ce jeudi 31 décembre que l’Etat hébreu serait «en droit d’agir» militairement si le Conseil de paix, créé par Donald Trump, ne...",
       "link": "https://www.liberation.fr/international/moyen-orient/gaza-israel-donne-jusquau-15-avril-pour-desarmer-le-hamas-avant-de-se-laisser-le-droit-dagir-par-tous-les-moyens-necessaires-20261231_4LQY66AAJVHVTE2OIJ6XO446YQ/",
-      "time": "Il y a 6h",
+      "time": "Il y a 10h",
       "pubDate": 1798737969.0
     },
     {
-      "id": "France Info-3299201626456894352",
+      "id": "France Info--8032407386630203955",
       "source": "France Info",
       "title": "Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
       "excerpt": "Avant l'Afrique, l'Europe et l'Amérique, les continents océanien et asiatique ont déjà commencé à célébrer le passage à la nouvelle année. Tour d'horizon des festivités à travers le monde.",
       "link": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/en-images-australie-thailande-inde-le-monde-bascule-peu-a-peu-en-2027_8351408.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 6h",
+      "time": "Il y a 10h",
       "pubDate": 1798737891.0
     },
     {
-      "id": "Libération-5794010152355484740",
+      "id": "Libération-7514952475659821710",
       "source": "Libération",
       "title": "L’opposition cubaine, grande absente du dialogue entre Washington et La Havane",
       "excerpt": "Après l’attaque aérienne du lundi 28 décembre, le régime communiste a arrêté plusieurs contestataires sur l’île et les maintient au secret. Qu’ils résistent aux persécutions à Cuba ou qu’ils militent...",
       "link": "https://www.liberation.fr/international/amerique/lopposition-cubaine-grande-absente-du-dialogue-entre-washington-et-la-havane-20261231_AGXQEWPQQNEOVEDSHFCNYXUAVI/",
-      "time": "Il y a 6h",
+      "time": "Il y a 10h",
       "pubDate": 1798737535.0
     },
     {
-      "id": "France Info-7498719351219368351",
+      "id": "France Info-5754878975606913325",
       "source": "France Info",
       "title": "Vents violents, transports perturbés, déplacements déconseillés... A quoi faut-il s'attendre au passage de la tempête Eric le 1er janvier ?",
       "excerpt": "Six départements seront en vigilance orange en raison des fortes pluies attendues, cinq pour neige et verglas et cinquante-deux à cause du vent. Les rafales pourront atteindre 130 km/h entre la Bretag...",
       "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/vents-violents-transports-perturbes-deplacements-deconseilles-a-quoi-faut-il-s-attendre-au-passage-de-la-tempete-eric-le-1er-janvier_8351105.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 6h",
+      "time": "Il y a 10h",
       "pubDate": 1798736472.0
     },
     {
-      "id": "Libération--4891833255957952689",
+      "id": "Libération-302916778776771389",
       "source": "Libération",
       "title": "Derniers vœux de Macron, cathédrale de Strasbourg évacuée, la tempête Eric arrive… L’actu de ce jeudi 31 décembre",
       "excerpt": "La rédaction de «Libération» récapitule les principales actualités du jour.",
       "link": "https://www.liberation.fr/international/europe/derniers-voeux-de-macron-cathedrale-de-strasbourg-evacuee-la-tempete-eric-arrive-lactu-de-ce-jeudi-31-decembre-20261231_NI6OIXNT6RFGBCMXUIUF3VDJMM/",
-      "time": "Il y a 6h",
+      "time": "Il y a 10h",
       "pubDate": 1798736469.0
     },
     {
-      "id": "Libération-1780000425917838687",
+      "id": "Libération-7401083923937828255",
       "source": "Libération",
       "title": "«Flupyradifurone» et «acétamipride» : retenez le nom de ces pesticides interdits, vous risquez d’en avaler dans vos mets et boissons sucrées en 2027",
       "excerpt": "Malgré la colère citoyenne, l’exécutif pousse pour que des dérogations soient accordées à ces insecticides toxiques pour les cultures de betteraves à sucre et dans certains vergers. Quitte à s’affranc...",
       "link": "https://www.liberation.fr/environnement/pollution/flupyradifurone-et-acetamipride-retenez-le-nom-de-ces-pesticides-interdits-vous-risquez-den-avaler-dans-vos-mets-et-boissons-sucrees-en-2027-20261231_JDNK4JA6CNFQJA2GVCMUQ4RCIY/",
-      "time": "Il y a 6h",
+      "time": "Il y a 10h",
       "pubDate": 1798736277.0
     },
     {
-      "id": "Libération-2340580215073985625",
+      "id": "Libération-3471473381023764633",
       "source": "Libération",
       "title": "Luxe : traiter ses gros clients de «vaches à lait» n’est certes pas sympa, mais c’est honnête",
       "excerpt": "Le directeur général de Kering, Luca de Meo, a dû s’excuser de propos tenus en interne. Malvenue, cette bourde dit néanmoins une réalité, dans un contexte de crise et de prix toujours plus stratosphér...",
       "link": "https://www.liberation.fr/lifestyle/mode/luxe-traiter-ses-gros-clients-de-vaches-a-lait-nest-certes-pas-sympa-mais-cest-honnete-20261231_V7EGCRIVKRHHHAXQYXCDEJZTKI/",
-      "time": "Il y a 6h",
+      "time": "Il y a 10h",
       "pubDate": 1798736159.0
     },
     {
-      "id": "Le Monde-5960660394116715596",
+      "id": "Le Monde-5599622506666464509",
       "source": "Le Monde",
       "title": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
       "excerpt": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-Fra...",
       "link": "https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
-      "time": "Il y a 6h",
+      "time": "Il y a 11h",
       "pubDate": 1798734655.0
     },
     {
-      "id": "Le Monde--2852538837991781715",
+      "id": "Le Monde--4071832024063789015",
       "source": "Le Monde",
       "title": "« Faire des “dates” en fin de mois, c’est compliqué » : quand les galères financières freinent les jeunes dans leurs rencontres amoureuses",
       "excerpt": "Partager des verres dans un bar, aller au cinéma ou au restaurant… les premiers rendez-vous impliquent de dépenser de l’argent. Un coût parfois lourd à supporter pour des étudiants et jeunes actifs, q...",
       "link": "https://www.lemonde.fr/campus/article/2026/12/31/faire-des-dates-en-fin-de-mois-c-est-complique-quand-les-galeres-financieres-freinent-les-jeunes-dans-leurs-rencontres-amoureuses_6827003_4401467.html",
-      "time": "Il y a 6h",
+      "time": "Il y a 11h",
       "pubDate": 1798734608.0
     },
     {
-      "id": "France Info-3973389359312075438",
+      "id": "France Info--3490123909247304847",
       "source": "France Info",
       "title": "\"Une fois le premier coup parti, on ne sait pas comment ça peut tourner\" : à Cuba, la crainte de nouvelles frappes américaines",
       "excerpt": "Donald Trump s'apprête-t-il à lancer de nouvelles frappes sur Cuba ? Les États-Unis suggèrent à leurs ressortissants de quitter l'île. A la veille du 68e anniversaire de la révolution cubaine, le prés...",
       "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/une-fois-le-premier-coup-parti-on-ne-sait-pas-comment-ca-peut-tourner-a-cuba-la-crainte-de-nouvelles-frappes-americaines_8351417.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 7h",
+      "time": "Il y a 11h",
       "pubDate": 1798733312.0
     },
     {
-      "id": "France Info--5698607925375270573",
+      "id": "France Info-8818046542109789323",
       "source": "France Info",
       "title": "\"On ne peut plus rien nous rendre\" : un an après la mort de Léo dans l'incendie de Crans-Montana, l'impossible deuil de ses parents",
       "excerpt": "Dominique et Anne-Martine Sanglard ont perdu leur fils de 21 ans dans l'incendie du bar Le Constellation, en Suisse, lors du réveillon du Nouvel An 2026. Ils racontent à franceinfo une année de douleu...",
       "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/on-ne-peut-plus-rien-nous-rendre-un-an-apres-la-mort-de-leo-dans-l-incendie-de-crans-montana-l-impossible-deuil-de-ses-parents_8331675.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 7h",
+      "time": "Il y a 11h",
       "pubDate": 1798733235.0
     },
     {
-      "id": "France Info--8709638975855233330",
+      "id": "France Info-7373656072183260372",
       "source": "France Info",
       "title": "Après différentes cyberattaques, tous les sites ouverts au public du ministère de l'Intérieur\" fermés durant trois jours \"pour effectuer les vérifications nécessaires\"",
       "excerpt": "Laurent Nuñez indique jeudi qu'une \"compromission de données a été caractérisée en fin de matinée\", suite à la cyberattaque qui a touché le site France Titres. Les autres sites concernés vont être fer...",
       "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 8h",
+      "time": "Il y a 12h",
       "pubDate": 1798730016.0
     },
     {
-      "id": "France Info-2785953972783530412",
+      "id": "France Info-3340395971817393921",
       "source": "France Info",
       "title": "Deux hommes interpellés après avoir crié \"Allah Akbar\" dans la cathédrale et une église de Strasbourg",
       "excerpt": "Une équipe de déminage est sur place, après l'interpellation de l'individu jeudi. Ce dernier est connu des services de police.",
       "link": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 8h",
+      "time": "Il y a 12h",
       "pubDate": 1798728978.0
     },
     {
-      "id": "Le Monde--1499928055522385787",
+      "id": "Le Monde-1103625346092962746",
       "source": "Le Monde",
       "title": "En Russie, le déclin de la population met à mal les rêves impérialistes de Vladimir Poutine",
       "excerpt": "Malgré des données démographiques tenues secrètes et les mesures pour encourager les femmes à devenir mères, la baisse de la natalité se poursuit en Russie. En parallèle, le pouvoir s’efforce de dissi...",
       "link": "https://www.lemonde.fr/international/article/2026/12/31/en-russie-le-declin-de-la-population-met-a-mal-les-reves-imperialistes-de-vladimir-poutine_6826992_3210.html",
-      "time": "Il y a 8h",
+      "time": "Il y a 13h",
       "pubDate": 1798727409.0
     },
     {
-      "id": "France Info-4036470902610629227",
+      "id": "France Info--1809682718177412992",
       "source": "France Info",
       "title": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
       "excerpt": "La Russie a accusé l'Ukraine d'avoir violé la trêve entrée en vigueur pour le Nouvel An, rapportant des centaines d'attaques de drones et d'artillerie.",
       "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-[lestitres]",
-      "time": "Il y a 9h",
+      "time": "Il y a 13h",
       "pubDate": 1798726432.0
     },
     {
-      "id": "Le Monde--3516012197024368669",
+      "id": "Le Monde-3648642251287393045",
       "source": "Le Monde",
       "title": "La France à l’heure du déclassement : l’objectif « irréaliste » de la réindustrialisation",
       "excerpt": "« La peur du déclassement français » (7/10). La désindustrialisation en France, qui s’était arrêtée pendant une décennie, a repris depuis trois ans. En Europe, elle touche maintenant jusqu’à l’Allemag...",
       "link": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html",
-      "time": "Il y a 10h",
+      "time": "Il y a 14h",
       "pubDate": 1798722005.0
     },
     {
-      "id": "Le Monde-328310616426297283",
+      "id": "Le Monde-5887753965277362782",
       "source": "Le Monde",
       "title": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
       "excerpt": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuste...",
       "link": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
-      "time": "Il y a 10h",
+      "time": "Il y a 14h",
       "pubDate": 1798722002.0
     },
     {
-      "id": "Le Monde-3738943746247004239",
+      "id": "Le Monde-7691249724200193106",
       "source": "Le Monde",
       "title": "« La belle aventure » du bathyscaphe, ce sous-marin qui fut le premier explorateur des abysses, bientôt restauré à Toulon",
       "excerpt": "Le « FNRS-III », fleuron des missions sous-marines françaises du milieu du XXᵉ siècle, qui rouille aujourd’hui dans la cité du Var, va faire peau neuve d’ici au printemps 2027. Retour sur l’histoire d...",
       "link": "https://www.lemonde.fr/sciences/article/2026/12/31/la-belle-aventure-du-bathyscaphe-ce-sous-marin-qui-fut-le-premier-explorateur-des-abysses-bientot-restaure-a-toulon_6826945_1650684.html",
-      "time": "Il y a 17h",
+      "time": "Il y a 22h",
       "pubDate": 1798695002.0
     },
     {
-      "id": "Le Monde-2913322648086540784",
+      "id": "Le Monde-4000816437599030551",
       "source": "Le Monde",
       "title": "Les Bulgares et les Roumains se voient comme des « citoyens européens de seconde zone », vingt ans après leur entrée dans l’UE",
       "excerpt": "Membres de l’Union européenne depuis 2007, la Bulgarie et la Roumanie sont confrontées à l’euroscepticisme grandissant de leur population. A l’image de ce qu’éprouvent les habitants de Roussé et de Gi...",
       "link": "https://www.lemonde.fr/international/article/2026/12/31/les-bulgares-et-les-roumains-se-voient-comme-des-citoyens-europeens-de-seconde-zone-vingt-ans-apres-leur-entree-dans-l-ue_6826852_3210.html",
-      "time": "Il y a 18h",
+      "time": "Il y a 22h",
       "pubDate": 1798693207.0
     }
   ],
   "anglophone": [
     {
-      "id": "BBC News--1398798712439097208",
+      "id": "BBC News-7191895342709362292",
+      "source": "BBC News",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "excerpt": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 1h",
+      "pubDate": 1798771931.0
+    },
+    {
+      "id": "BBC News--58907570232040105",
+      "source": "BBC News",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "excerpt": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 2h",
+      "pubDate": 1798767798.0
+    },
+    {
+      "id": "BBC News--258673875187666631",
+      "source": "BBC News",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "excerpt": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "time": "Il y a 2h",
+      "pubDate": 1798765735.0
+    },
+    {
+      "id": "The Guardian-7121695753673704923",
+      "source": "The Guardian",
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "excerpt": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organization...",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "time": "Il y a 2h",
+      "pubDate": 1798765347.0
+    },
+    {
+      "id": "BBC News--6664654148347079577",
       "source": "BBC News",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "excerpt": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 4 min",
-      "pubDate": 1798759308.0
+      "time": "Il y a 4h",
+      "pubDate": 1798760955.0
     },
     {
-      "id": "NPR--7712644369436732687",
+      "id": "The Guardian-6164705663831686349",
+      "source": "The Guardian",
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "excerpt": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠<a href=\"https://www.theguardian.com/us-news/donaldtrump\">Donald Trump</a> has raised...",
+      "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "time": "Il y a 4h",
+      "pubDate": 1798759227.0
+    },
+    {
+      "id": "NPR--3452235089748527967",
       "source": "NPR",
       "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
       "excerpt": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
       "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-      "time": "Il y a 10 min",
+      "time": "Il y a 4h",
       "pubDate": 1798758996.0
     },
     {
-      "id": "NPR--8490505330823240645",
+      "id": "NPR--2217130817019830620",
+      "source": "NPR",
+      "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+      "excerpt": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+      "time": "Il y a 5h",
+      "pubDate": 1798757575.0
+    },
+    {
+      "id": "NPR--6211958988730504336",
       "source": "NPR",
       "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
       "excerpt": "What the latest tariffs on Canadian imports will mean for the American car industry.",
       "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
-      "time": "Il y a 35 min",
+      "time": "Il y a 5h",
       "pubDate": 1798757449.0
     },
     {
-      "id": "BBC News--6226160937658819477",
+      "id": "BBC News-5345859889739018260",
       "source": "BBC News",
       "title": "Trump says US working to get stranded Americans out of Cuba",
       "excerpt": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
       "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 1h",
+      "time": "Il y a 6h",
       "pubDate": 1798753587.0,
       "sources": [
         "BBC News",
@@ -312,205 +366,151 @@
       "sourceCount": 2
     },
     {
-      "id": "BBC News--539822589487091807",
+      "id": "BBC News--9218430543339429621",
       "source": "BBC News",
       "title": "'The toughest year for Cubans' - BBC reports from Havana",
       "excerpt": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
       "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 2h",
+      "time": "Il y a 6h",
       "pubDate": 1798751342.0
     },
     {
-      "id": "BBC News--7570753251829575637",
+      "id": "BBC News--6292809433442378433",
       "source": "BBC News",
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "excerpt": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 3h",
+      "time": "Il y a 7h",
       "pubDate": 1798748131.0
     },
     {
-      "id": "The Guardian-3886183416669081568",
+      "id": "The Guardian-3787181581693891980",
       "source": "The Guardian",
       "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
       "excerpt": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in <a href=\"https://www.theguardian.com/world/cuba\">Cuba</a> have released a pro...",
       "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-      "time": "Il y a 5h",
+      "time": "Il y a 9h",
       "pubDate": 1798741478.0
     },
     {
-      "id": "BBC News-7132746918967960236",
-      "source": "BBC News",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "excerpt": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 5h",
-      "pubDate": 1798739620.0
-    },
-    {
-      "id": "NPR-1643193370742385969",
+      "id": "NPR-9049568878753399896",
       "source": "NPR",
       "title": "2026 was the year that AI became impossible to ignore",
       "excerpt": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
       "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-      "time": "Il y a 5h",
+      "time": "Il y a 10h",
       "pubDate": 1798738263.0
     },
     {
-      "id": "NPR--3951254900803932852",
+      "id": "NPR-3235800136620234793",
       "source": "NPR",
       "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
       "excerpt": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
       "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-      "time": "Il y a 6h",
+      "time": "Il y a 10h",
       "pubDate": 1798737891.0
     },
     {
-      "id": "BBC News-3619236633181268930",
+      "id": "BBC News--4595856186541523104",
       "source": "BBC News",
       "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
       "excerpt": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
       "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 6h",
+      "time": "Il y a 10h",
       "pubDate": 1798736953.0
     },
     {
-      "id": "BBC News-6850942044325333034",
+      "id": "BBC News--8051163141333273927",
       "source": "BBC News",
       "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
       "excerpt": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
       "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 10h",
+      "time": "Il y a 15h",
       "pubDate": 1798720397.0
     },
     {
-      "id": "NPR-2126166781569611314",
+      "id": "NPR-7044025449074821299",
       "source": "NPR",
       "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
       "excerpt": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
       "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-      "time": "Il y a 11h",
+      "time": "Il y a 15h",
       "pubDate": 1798719801.0
     },
     {
-      "id": "NPR-2024605931032339106",
+      "id": "NPR-633759685326675641",
       "source": "NPR",
       "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
       "excerpt": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
       "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-      "time": "Il y a 12h",
+      "time": "Il y a 16h",
       "pubDate": 1798715615.0
     },
     {
-      "id": "BBC News-8916722758203971550",
-      "source": "BBC News",
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "excerpt": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 12h",
-      "pubDate": 1798715315.0
-    },
-    {
-      "id": "The Guardian--306067969884691260",
+      "id": "The Guardian--9123443792425020596",
       "source": "The Guardian",
       "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
       "excerpt": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south <a h...",
       "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
-      "time": "Il y a 12h",
+      "time": "Il y a 16h",
       "pubDate": 1798714849.0
     },
     {
-      "id": "BBC News--4229876609116826086",
-      "source": "BBC News",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "excerpt": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 12h",
-      "pubDate": 1798714357.0
-    },
-    {
-      "id": "NPR-3393639526660124113",
+      "id": "NPR-1636729568012559069",
       "source": "NPR",
       "title": "4 tiny tweaks to help you get back into an old hobby",
       "excerpt": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for.<br />",
       "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
-      "time": "Il y a 13h",
+      "time": "Il y a 17h",
       "pubDate": 1798711200.0
     },
     {
-      "id": "NPR-741092296307649445",
+      "id": "NPR-7755862555139357470",
       "source": "NPR",
       "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
       "excerpt": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.<br />",
       "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
-      "time": "Il y a 13h",
+      "time": "Il y a 17h",
       "pubDate": 1798711200.0
     },
     {
-      "id": "NPR-7513963892570160254",
+      "id": "NPR--5423745862360927636",
       "source": "NPR",
       "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
       "excerpt": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
       "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-      "time": "Il y a 13h",
+      "time": "Il y a 17h",
       "pubDate": 1798711012.0
     },
     {
-      "id": "NPR-3166368060837241358",
-      "source": "NPR",
-      "title": "Morning news brief",
-      "excerpt": "Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm.",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
-      "time": "Il y a 13h",
-      "pubDate": 1798710514.0
-    },
-    {
-      "id": "BBC News--1045898853347904810",
+      "id": "BBC News--1706834820637682884",
       "source": "BBC News",
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "excerpt": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "time": "Il y a 16h",
+      "time": "Il y a 20h",
       "pubDate": 1798701623.0
     },
     {
-      "id": "The Guardian--6664743490435088149",
+      "id": "The Guardian--3108617310449190479",
       "source": "The Guardian",
       "title": "After 30 years, is the ANC’s domination of South African politics fading?",
       "excerpt": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sig...",
       "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
-      "time": "Il y a 17h",
+      "time": "Il y a 21h",
       "pubDate": 1798696844.0
     },
     {
-      "id": "The Guardian-8972649233443149350",
+      "id": "The Guardian-8053107994133937901",
       "source": "The Guardian",
       "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
       "excerpt": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country o...",
       "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-      "time": "Il y a 18h",
+      "time": "Il y a 22h",
       "pubDate": 1798693242.0
     },
     {
-      "id": "The Guardian-4890296152816246112",
-      "source": "The Guardian",
-      "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-      "excerpt": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US <ul><li><a href=\"https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intenti...",
-      "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "time": "Il y a 18h",
-      "pubDate": 1798692579.0
-    },
-    {
-      "id": "The Guardian-3013671806350990710",
-      "source": "The Guardian",
-      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-      "excerpt": "This live blog is now closed. You can read our latest full report here: <ul><li><a href=\"https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-...",
-      "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "time": "Il y a 1j",
-      "pubDate": 1798669675.0
-    },
-    {
-      "id": "The Guardian--4726622866322827266",
+      "id": "The Guardian--285420924757476560",
       "source": "The Guardian",
       "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
       "excerpt": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through internation...",
@@ -519,7 +519,7 @@
       "pubDate": 1798462820.0
     },
     {
-      "id": "The Guardian--6524384710962437656",
+      "id": "The Guardian--5829956981353882223",
       "source": "The Guardian",
       "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
       "excerpt": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of s...",
@@ -528,7 +528,7 @@
       "pubDate": 1798434010.0
     },
     {
-      "id": "The Guardian-3232805440347590030",
+      "id": "The Guardian--5280995729799005490",
       "source": "The Guardian",
       "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
       "excerpt": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌b...",
@@ -537,5 +537,5 @@
       "pubDate": 1798390103.0
     }
   ],
-  "lastUpdate": "2026-12-31T23:26:43.251685"
+  "lastUpdate": "2027-01-01T03:53:19.164184"
 }
